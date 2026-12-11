@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "version": "0.8.0",
+  "reviewed": "2026-12-11",
+  "patch": "3.4",
+  "sources": [
+    "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-training-modes-and-materials/",
+    "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-battery-charge/",
+    "https://gachafans.com/zzz/guides/drive-discs-and-leveling",
+    "https://www.gamermir.com/zenless-zone-zero/articles/zenless-zone-zero-sunbringer-core-skills-materials"
+  ],
+  "routes": {
+    "simulation": {
+      "battery": 20,
+      "unit": "enemy card"
+    },
+    "expert": {
+      "battery": 40,
+      "unit": "run"
+    },
+    "weekly": {
+      "battery": 60,
+      "unit": "paid run",
+      "freePerWeek": 3
+    },
+    "disc": {
+      "battery": 60,
+      "unit": "run"
+    }
+  },
+  "scope": "Editable observed yield per unit; no assumed difficulty/drop distribution. Separate-material runs may co-drop other required resources; do not treat summed scenarios as an exact farming cost. No RNG completion guarantee. Daily budget user-defined."
+}

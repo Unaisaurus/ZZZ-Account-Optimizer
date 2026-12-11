@@ -1,4 +1,4 @@
-# ZZZ Account Optimizer (ZAO) — v0.7 foundation
+# ZZZ Account Optimizer (ZAO) — v0.8 foundation
 
 Open `index.html` directly in a modern browser. No installation, account, network access, server, or credentials required. Alternatively serve the folder with `python -m http.server 8000` and visit `http://localhost:8000`. Browser storage is origin-specific; export a JSON backup before moving between file URLs, servers, or devices.
 
@@ -46,3 +46,6 @@ Partial W-Engine specialties, 31 Bangboo conditions, 26 Drive Disc set records a
 
 ## v0.7: Endgame planner
 Versioned December 2–18 Deadly Assault Trial snapshot, separate Adversity preset, announced Phase II/III lineups (unknown conditions), and editable Shiyu Defense Phase I rooms for today's reset. Official Shiyu phase buffs are documented but not mapped to unverified rooms. Add nine current-patch candidates and three official W-Engine identities. Solve non-overlapping curated Agent teams with optional locked squads, then assign owned Bangboo globally (active conditions, filled slots, level). Lexicographic objective is an explicit heuristic, not measured damage. User-editable room conditions; save to an existing-format squad plan with optional challenge metadata. Snapshot expiry warns rather than silently updating. No equipment sharing, real score simulation, or joint Agent/Bangboo optimization. Test: `node tests/endgame.cjs` and existing suites; `node scripts/sync-data.cjs` after data edits. Full browser interaction testing still pending.
+
+## v0.8: Shared investment portfolio and performance history
+Persist optional per-Agent upgrade targets, shared inventory shortfalls, an EXP-equivalent pool and editable farming assumptions. Battery costs are sourced; yields are user-entered. The separate-material scenario excludes co-drops, synthesis, training Denny, passive income and RNG; unknown costs and inventories are identified. Three free weekly claims shared globally. History stores manually recorded results with build/equipment snapshots; does not infer causation or automatically rank combat performance. Old schema-1 backups are accepted; optional fields validated on load/import. Run `node tests/portfolio.cjs` and existing tests. Full browser interaction testing pending.
