@@ -1,0 +1,416 @@
+{
+  "schema": 1,
+  "version": "0.7.0",
+  "patch": "3.4",
+  "reviewed": "2026-12-11",
+  "scope": "Dated rotation snapshots, manually editable encounter conditions, heuristic matching and non-overlap. Not score predictions. For unknown conditions leave empty; published future phases are lineups only. Verify in-game before deploying.",
+  "sources": [
+    "https://zenless.hoyoverse.com/en-us/news/167559",
+    "https://gamemarket.gg/news/zenless-zone-zero/zzz-deadly-assault-guide-current-bosses-buffs-and-best-teams",
+    "https://www.reddit.com/r/ZZZ_Discussion/comments/1yak982/deadly_assault_341_20261202_discussion/",
+    "https://zenlesscodes.com/endgame/",
+    "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-shiyu-defense/",
+    "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault"
+  ],
+  "damageAliases": {
+    "sunbringer": {
+      "attribute": "Fire",
+      "source": "https://gamemarket.gg/news/zenless-zone-zero/zzz-deadly-assault-guide-current-bosses-buffs-and-best-teams"
+    },
+    "miyabi": {
+      "attribute": "Ice",
+      "source": "https://www.prydwen.gg/zenless/characters/miyabi"
+    },
+    "yixuan": {
+      "attribute": "Ether",
+      "source": "https://www.prydwen.gg/zenless/characters/yixuan"
+    }
+  },
+  "rotations": [
+    {
+      "id": "da-341",
+      "mode": "Deadly Assault",
+      "label": "3.4 Phase I · Trial (Dec 2–18)",
+      "start": "2026-12-02",
+      "end": "2026-12-18",
+      "dateStatus": "published start and reported reset date; server time may differ",
+      "noRepeatBoo": true,
+      "stages": [
+        {
+          "id": "newborn",
+          "name": "Newborn Chain - ???",
+          "weak": [
+            "Fire"
+          ],
+          "resist": [
+            "Ice"
+          ],
+          "favor": [
+            "Armorer"
+          ],
+          "avoid": [
+            "Anomaly"
+          ],
+          "notes": "Sharp and Laceration-oriented fight; Attribute Anomaly DMG reduced by 40%. Defensive Assists and clone stuns help create Fractured Core stacks.",
+          "source": "https://gamemarket.gg/news/zenless-zone-zero/zzz-deadly-assault-guide-current-bosses-buffs-and-best-teams"
+        },
+        {
+          "id": "phaethon",
+          "name": "Phaethon of the Scorched Horizon",
+          "weak": [
+            "Ice",
+            "Wind"
+          ],
+          "resist": [
+            "Physical"
+          ],
+          "favor": [
+            "Anomaly"
+          ],
+          "avoid": [],
+          "notes": "Anomaly-oriented fight; match damage type and mechanics rather than relying on weakness alone.",
+          "source": "https://gamemarket.gg/news/zenless-zone-zero/zzz-deadly-assault-guide-current-bosses-buffs-and-best-teams"
+        },
+        {
+          "id": "truvia",
+          "name": "Etheric Other - Truvia",
+          "weak": [
+            "Fire"
+          ],
+          "resist": [
+            "Ice"
+          ],
+          "favor": [
+            "Anomaly"
+          ],
+          "avoid": [],
+          "notes": "Fire Anomaly-oriented fight; reserve the Fire Anomaly squad here when possible.",
+          "source": "https://gamemarket.gg/news/zenless-zone-zero/zzz-deadly-assault-guide-current-bosses-buffs-and-best-teams"
+        }
+      ],
+      "buffs": [
+        {
+          "name": "Temper",
+          "favor": [
+            "Armorer"
+          ],
+          "attributes": [
+            "Fire"
+          ],
+          "notes": "Armorer DEF and Fire DMG; critical hits boost Laceration DMG."
+        },
+        {
+          "name": "Encircle",
+          "favor": [
+            "Anomaly"
+          ],
+          "attributes": [
+            "Ice",
+            "Ether"
+          ],
+          "notes": "Anomaly ATK, Ice/Ether DMG, Disorder and Abloom bonuses."
+        },
+        {
+          "name": "Blazing Oblivion",
+          "favor": [
+            "Anomaly"
+          ],
+          "attributes": [
+            "Fire"
+          ],
+          "notes": "Fire DMG and buildup; critical Attribute Anomaly hits grant a squad Anomaly bonus."
+        }
+      ],
+      "buffSource": "https://www.reddit.com/r/ZZZ_Discussion/comments/1yak982/deadly_assault_341_20261202_discussion/"
+    },
+    {
+      "id": "da-341-adv",
+      "mode": "Deadly Assault",
+      "label": "3.4 Phase I · Adversity (separate)",
+      "start": "2026-12-02",
+      "end": "2026-12-18",
+      "dateStatus": "separate challenge after nine stars; trial lineup may be reused",
+      "noRepeatBoo": true,
+      "stages": [
+        {
+          "id": "kusarikku",
+          "name": "Integrated - Kusarikku",
+          "weak": [
+            "Fire"
+          ],
+          "resist": [],
+          "favor": [
+            "Armorer"
+          ],
+          "avoid": [],
+          "notes": "Defensive Assists and stuns apply Exposed stacks favoring Sharp and Laceration. Separate from Trial lineup locks.",
+          "source": "https://gamemarket.gg/news/zenless-zone-zero/zzz-deadly-assault-guide-current-bosses-buffs-and-best-teams"
+        }
+      ],
+      "buffs": [
+        {
+          "name": "Temper",
+          "favor": [
+            "Armorer"
+          ],
+          "attributes": [
+            "Fire"
+          ],
+          "notes": "Armorer/Fire and Laceration effects."
+        },
+        {
+          "name": "Encircle",
+          "favor": [
+            "Anomaly"
+          ],
+          "attributes": [
+            "Ice",
+            "Ether"
+          ],
+          "notes": "Anomaly and Ice/Ether effects."
+        },
+        {
+          "name": "Blazing Oblivion",
+          "favor": [
+            "Anomaly"
+          ],
+          "attributes": [
+            "Fire"
+          ],
+          "notes": "Fire and Anomaly effects."
+        }
+      ],
+      "buffSource": "https://www.reddit.com/r/ZZZ_Discussion/comments/1yak982/deadly_assault_341_20261202_discussion/"
+    },
+    {
+      "id": "da-342",
+      "mode": "Deadly Assault",
+      "label": "3.4 Phase II · announced Trial",
+      "start": null,
+      "end": null,
+      "dateStatus": "announced lineup only; exact phase dates and encounter conditions not confirmed",
+      "noRepeatBoo": true,
+      "stages": [
+        {
+          "id": "phase2-0",
+          "name": "Newborn Chain - ???",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Confirm this phase's conditions in game.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        },
+        {
+          "id": "phase2-1",
+          "name": "Ye Shiyuan the Thrall",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Confirm this phase's conditions in game.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        },
+        {
+          "id": "phase2-2",
+          "name": "Girtablullu",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Confirm this phase's conditions in game.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        }
+      ],
+      "buffs": []
+    },
+    {
+      "id": "da-343",
+      "mode": "Deadly Assault",
+      "label": "3.4 Phase III · announced Trial",
+      "start": null,
+      "end": null,
+      "dateStatus": "announced lineup only; exact phase dates and encounter conditions not confirmed",
+      "noRepeatBoo": true,
+      "stages": [
+        {
+          "id": "phase3-0",
+          "name": "Kusarikku",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Confirm this phase's conditions in game.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        },
+        {
+          "id": "phase3-1",
+          "name": "Autonomous Assault Unit - Typhon Destroyer",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Confirm this phase's conditions in game.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        },
+        {
+          "id": "phase3-2",
+          "name": "Etheric Other - Truvia",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Confirm this phase's conditions in game.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        }
+      ],
+      "buffs": []
+    },
+    {
+      "id": "sd-341-f5",
+      "mode": "Shiyu Defense",
+      "label": "3.4 Phase I · Fifth Frontier (editable)",
+      "start": "2026-12-11",
+      "end": null,
+      "dateStatus": "phase buffs published; room enemy data not independently confirmed for today's reset",
+      "noRepeatBoo": true,
+      "stages": [
+        {
+          "id": "f5-1",
+          "name": "Room 1",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Enter current room conditions from the game.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        },
+        {
+          "id": "f5-2",
+          "name": "Room 2",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Enter current room conditions from the game.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        },
+        {
+          "id": "f5-3",
+          "name": "Room 3",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Enter current room conditions from the game.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        }
+      ],
+      "buffs": [],
+      "referenceBuffs": [
+        {
+          "name": "Armorer",
+          "notes": "DEF and Sharp DMG bonuses, Fire resistance ignore on Armorer hits, Defensive Assist Daze."
+        },
+        {
+          "name": "Fire Anomaly",
+          "notes": "Fire buildup and Fire Anomaly damage; critical Anomaly hits grant Energy and AP."
+        },
+        {
+          "name": "Wind Attack",
+          "notes": "Wind DMG and ATK; EX triggers Wind resistance ignore and Basic Attack DMG."
+        }
+      ]
+    },
+    {
+      "id": "sd-341-f14",
+      "mode": "Shiyu Defense",
+      "label": "3.4 Phase I · Frontiers 1–4 (one frontier)",
+      "start": "2026-12-11",
+      "end": null,
+      "dateStatus": "editable halves; do not combine all frontiers into one locked allocation",
+      "noRepeatBoo": true,
+      "stages": [
+        {
+          "id": "half-1",
+          "name": "Half 1",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Enter weakness/resistance and applicable buff for this frontier.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        },
+        {
+          "id": "half-2",
+          "name": "Half 2",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "Enter weakness/resistance and applicable buff for this frontier.",
+          "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+        }
+      ],
+      "buffs": [],
+      "referenceBuffs": [
+        {
+          "name": "Phase I",
+          "notes": "Official phase effects include Armorer, Fire Anomaly and Wind Attack bonuses. Confirm which effect applies to this room."
+        }
+      ]
+    },
+    {
+      "id": "custom",
+      "mode": "Other",
+      "label": "Custom three-room challenge",
+      "start": null,
+      "end": null,
+      "dateStatus": "user-defined",
+      "noRepeatBoo": true,
+      "stages": [
+        {
+          "id": "custom-1",
+          "name": "Room 1",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "User-entered conditions.",
+          "source": ""
+        },
+        {
+          "id": "custom-2",
+          "name": "Room 2",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "User-entered conditions.",
+          "source": ""
+        },
+        {
+          "id": "custom-3",
+          "name": "Room 3",
+          "weak": [],
+          "resist": [],
+          "favor": [],
+          "avoid": [],
+          "notes": "User-entered conditions.",
+          "source": ""
+        }
+      ],
+      "buffs": []
+    }
+  ],
+  "announcedAdversity": [
+    {
+      "phase": "II",
+      "name": "Integrated - Girtablullu - Stagnant Aberrant"
+    },
+    {
+      "phase": "III",
+      "name": "Integrated - Girtablullu - Stagnant Aberrant"
+    }
+  ]
+}

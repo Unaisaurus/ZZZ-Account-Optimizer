@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.6.0",
+  "version": "0.7.0",
   "patch": "3.4",
   "reviewed": "2026-12-11",
   "scope": "Partial Additional Ability rules and curated team candidates. A match means source-supported composition, not optimal damage, exact rotation, or guaranteed challenge performance. Same-attribute matching uses exact recorded attribute; special-attribute equivalence not assumed. Potential enhancements not modeled. No extrapolation to unreviewed teams.",
@@ -793,6 +793,132 @@
         "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
       ],
       "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-30",
+      "agents": [
+        "sunbringer",
+        "roxy",
+        "robin"
+      ],
+      "reason": "Sharp/Laceration carry with dedicated stun and Armorer-oriented Defense support.",
+      "sources": [
+        "https://www.zzz-build.com/news/sunbringer-zzz-kit",
+        "https://gachafans.com/zzz/guides/sunbringer-build-and-teams",
+        "https://www.topuplive.com/news/zzz-deadly-assault-3-4-guide.html"
+      ],
+      "confidence": "current-patch guide/community candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-31",
+      "agents": [
+        "sunbringer",
+        "norma",
+        "robin"
+      ],
+      "reason": "Alternate Armorer composition using Norma's stun support.",
+      "sources": [
+        "https://www.zzz-build.com/news/sunbringer-zzz-kit",
+        "https://www.topuplive.com/news/zzz-deadly-assault-3-4-guide.html"
+      ],
+      "confidence": "current-patch guide/community candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-32",
+      "agents": [
+        "sunbringer",
+        "trigger",
+        "robin"
+      ],
+      "reason": "Off-field stun alternative for the Armorer carry.",
+      "sources": [
+        "https://gachafans.com/zzz/guides/sunbringer-build-and-teams",
+        "https://hoyobuild.com/en/zzz/news/version-3-4-phase-1-sunbringer-robin-channels",
+        "https://www.reddit.com/r/ZZZ_Discussion/comments/1yak982/deadly_assault_341_20261202_discussion/"
+      ],
+      "confidence": "current-patch guide/community candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-33",
+      "agents": [
+        "remielle",
+        "phoenix",
+        "velina"
+      ],
+      "reason": "Three-Anomaly composition with Fire Anomaly contribution; recorded in current rotation clears.",
+      "sources": [
+        "https://www.zzz-build.com/news/sunbringer-zzz-kit",
+        "https://www.topuplive.com/news/zzz-deadly-assault-3-4-guide.html",
+        "https://www.reddit.com/r/ZZZ_Discussion/comments/1yak982/deadly_assault_341_20261202_discussion/"
+      ],
+      "confidence": "current-patch guide/community candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-34",
+      "agents": [
+        "promeia",
+        "vivian",
+        "yuzuha"
+      ],
+      "reason": "Anomaly team used on Phaethon in current rotation reports.",
+      "sources": [
+        "https://www.reddit.com/r/ZZZ_Discussion/comments/1yak982/deadly_assault_341_20261202_discussion/"
+      ],
+      "confidence": "current-patch guide/community candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-35",
+      "agents": [
+        "miyabi",
+        "nangong",
+        "yuzuha"
+      ],
+      "reason": "Anomaly-focused team with stun support; reported current rotation clear.",
+      "sources": [
+        "https://www.reddit.com/r/ZZZ_Discussion/comments/1yak982/deadly_assault_341_20261202_discussion/"
+      ],
+      "confidence": "current-patch guide/community candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-36",
+      "agents": [
+        "claret",
+        "roxy",
+        "rina"
+      ],
+      "reason": "Alternative Armorer core; community-suggested rather than independently benchmarked.",
+      "sources": [
+        "https://www.reddit.com/r/ZZZ_Discussion/comments/1yak982/deadly_assault_341_20261202_discussion/"
+      ],
+      "confidence": "current-patch guide/community candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-37",
+      "agents": [
+        "pyrois",
+        "norma",
+        "nicole"
+      ],
+      "reason": "Accessible story Agent with stun and DEF-reduction support; community-reported candidate.",
+      "sources": [
+        "https://www.reddit.com/r/ZZZ_Advice/comments/1xt5h33/teams_for_shiyu_defense_just_got_phoenix/",
+        "https://www.reddit.com/r/ZZZ_Discussion/comments/1yak982/deadly_assault_341_20261202_discussion/"
+      ],
+      "confidence": "current-patch guide/community candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-38",
+      "agents": [
+        "ye-shunguang",
+        "dialyn",
+        "sunna"
+      ],
+      "reason": "Attack carry with stun and support; community-recommended team.",
+      "sources": [
+        "https://www.reddit.com/r/ZZZ_Advice/comments/1ye57k2/its_me_again_the_30_planner_dude_what_do_you/",
+        "https://www.prydwen.gg/zenless/characters/ye-shunguang"
+      ],
+      "confidence": "current-patch guide/community candidate; not comparative DPS evidence"
     }
   ]
 }

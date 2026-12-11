@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.6.0",
+  "version": "0.7.0",
   "reviewed": "2026-12-11",
   "patch": "3.4",
   "scope": "Partial specialty compatibility, guide examples, Bangboo squad requirements and disc set detection. Source snapshots differ in age; not a full patch-complete equipment database. Exact attribute matching; special equivalences are marked unknown. No passive uptime, damage simulation, or purchase recommendations.",
@@ -404,6 +404,24 @@
       "name": "Starlight Rider Faceplate",
       "specialty": "Rupture",
       "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "dragonfire-mirage": {
+      "name": "Dragonfire Mirage",
+      "specialty": "Armorer",
+      "releaseStatus": "released",
+      "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+    },
+    "iridescent-starsong": {
+      "name": "Iridescent Starsong",
+      "specialty": "Defense",
+      "releaseStatus": "released",
+      "source": "https://zenless.hoyoverse.com/en-us/news/167559"
+    },
+    "requiem-araneae": {
+      "name": "Requiem Araneae",
+      "specialty": "Anomaly",
+      "releaseStatus": "upcoming",
+      "source": "https://zenless.hoyoverse.com/en-us/news/167559"
     }
   },
   "bangboo": {
