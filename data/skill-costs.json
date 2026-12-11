@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "id": "combat-skill-costs",
+  "version": "1.0.0",
+  "reviewed": "2026-12-11",
+  "status": "published reference tables; standard base combat skills; not independently verified in client for every agent or v3.4 exception",
+  "sources": [
+    "https://win.gg/zzz-full-evelyn-materials-pre-farm-guide-for-promotion-skills/",
+    "https://www.zzz-build.com/agents/sunna/materials",
+    "https://www.icy-veins.com/zenless-zone-zero/agent-leveling"
+  ],
+  "rows": [
+    {
+      "level": 2,
+      "tier": "Basic",
+      "chips": 2,
+      "denny": 2000,
+      "pass": 0
+    },
+    {
+      "level": 3,
+      "tier": "Basic",
+      "chips": 3,
+      "denny": 3000,
+      "pass": 0
+    },
+    {
+      "level": 4,
+      "tier": "Advanced",
+      "chips": 2,
+      "denny": 6000,
+      "pass": 0
+    },
+    {
+      "level": 5,
+      "tier": "Advanced",
+      "chips": 3,
+      "denny": 9000,
+      "pass": 0
+    },
+    {
+      "level": 6,
+      "tier": "Advanced",
+      "chips": 4,
+      "denny": 12000,
+      "pass": 0
+    },
+    {
+      "level": 7,
+      "tier": "Advanced",
+      "chips": 6,
+      "denny": 18000,
+      "pass": 0
+    },
+    {
+      "level": 8,
+      "tier": "Specialized",
+      "chips": 5,
+      "denny": 45000,
+      "pass": 0
+    },
+    {
+      "level": 9,
+      "tier": "Specialized",
+      "chips": 8,
+      "denny": 67500,
+      "pass": 0
+    },
+    {
+      "level": 10,
+      "tier": "Specialized",
+      "chips": 10,
+      "denny": 90000,
+      "pass": 0
+    },
+    {
+      "level": 11,
+      "tier": "Specialized",
+      "chips": 12,
+      "denny": 112500,
+      "pass": 0
+    },
+    {
+      "level": 12,
+      "tier": "Specialized",
+      "chips": 15,
+      "denny": 135000,
+      "pass": 1
+    }
+  ],
+  "families": [
+    "Physical",
+    "Burn",
+    "Freeze",
+    "Shock",
+    "Ether",
+    "Windbite",
+    "Lumiflux"
+  ],
+  "standardAttributeFamily": {
+    "Physical": "Physical",
+    "Fire": "Burn",
+    "Ice": "Freeze",
+    "Electric": "Shock",
+    "Ether": "Ether"
+  }
+}

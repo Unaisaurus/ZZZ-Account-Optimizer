@@ -1,4 +1,4 @@
-# ZZZ Account Optimizer (ZAO) — v0.1 foundation
+# ZZZ Account Optimizer (ZAO) — v0.2 foundation
 
 Open `index.html` directly in a modern browser. No installation, account, network access, server, or credentials required. Alternatively serve the folder with `python -m http.server 8000` and visit `http://localhost:8000`. Browser storage is origin-specific; export a JSON backup before moving between file URLs, servers, or devices.
 
@@ -27,4 +27,7 @@ This is a dependency-free first slice rather than the proposed React/TypeScript/
 Unofficial fan project; not affiliated with HoYoverse.
 
 ## Tests
-`node test_logic.cjs` runs logic and view-template smoke tests with a stub DOM. `python test_smoke.py` is an optional browser interaction test (requires Playwright and Chromium). Browser automation in the development environment was blocked by managed browser policy, so the end-to-end browser test has not passed there. The optional test uses a routed test origin and no external network requests.
+`node tests/logic.cjs` runs logic and view-template smoke tests with a stub DOM. Full browser interaction testing remains unverified.
+
+## v0.2: Combat skill investment calculator
+Select an owned Agent, confirm the chip family, and set each base skill target or leave it excluded. The app totals published standard per-level costs, subtracts recorded inventory without treating unknown quantities as zero, and flags incomplete starting data. This does not account for Agent-level prerequisites, promotion, Core Skill, EXP, material crafting or farm rates. The table has source URLs and a review date in `data/skill-costs.json`. The reviewed source is not proof of every current patch exception; special attribute chip families require confirmation. Run `node scripts/sync-data.cjs` after editing the table and `node tests/logic.cjs` before committing. Personal save schema and key are unchanged.
