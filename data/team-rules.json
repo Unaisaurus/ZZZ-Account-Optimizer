@@ -1,0 +1,773 @@
+{
+  "schema": 1,
+  "version": "0.5.0",
+  "patch": "3.4",
+  "reviewed": "2026-12-11",
+  "scope": "Partial Additional Ability rules and curated team candidates. A match means source-supported composition, not optimal damage, exact rotation, or guaranteed challenge performance. Same-attribute matching uses exact recorded attribute; special-attribute equivalence not assumed. Potential enhancements not modeled. No extrapolation to unreviewed teams.",
+  "rules": {
+    "miyabi": {
+      "specialties": [
+        "Support"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/miyabi"
+    },
+    "yanagi": {
+      "specialties": [
+        "Anomaly"
+      ],
+      "sameAttribute": true,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/yanagi"
+    },
+    "soukaku": {
+      "specialties": [],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/soukaku"
+    },
+    "zhu-yuan": {
+      "specialties": [
+        "Support"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/zhu-yuan"
+    },
+    "qingyi": {
+      "specialties": [
+        "Attack"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/qingyi"
+    },
+    "nicole": {
+      "specialties": [],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/nicole-demara"
+    },
+    "astra-yao": {
+      "specialties": [
+        "Attack",
+        "Anomaly",
+        "Rupture"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/astra-yao"
+    },
+    "evelyn": {
+      "specialties": [
+        "Stun",
+        "Support"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/evelyn"
+    },
+    "lighter": {
+      "specialties": [
+        "Attack"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/lighter"
+    },
+    "yixuan": {
+      "specialties": [
+        "Stun",
+        "Support",
+        "Defense"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/yixuan"
+    },
+    "ju-fufu": {
+      "specialties": [
+        "Attack",
+        "Rupture"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/ju-fufu"
+    },
+    "pan-yinhu": {
+      "specialties": [
+        "Rupture"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/pan-yinhu"
+    },
+    "yuzuha": {
+      "specialties": [
+        "Anomaly"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+    },
+    "vivian": {
+      "specialties": [
+        "Anomaly"
+      ],
+      "sameAttribute": true,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/vivian"
+    },
+    "alice": {
+      "specialties": [
+        "Anomaly",
+        "Support"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/alice"
+    },
+    "jane-doe": {
+      "specialties": [
+        "Anomaly"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/jane-doe"
+    },
+    "anby": {
+      "specialties": [],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/anby-demara"
+    },
+    "billy": {
+      "specialties": [],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/billy-kid"
+    },
+    "anton": {
+      "specialties": [],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/anton"
+    },
+    "rina": {
+      "specialties": [],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/rina"
+    },
+    "ben": {
+      "specialties": [],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/ben"
+    },
+    "pulchra": {
+      "specialties": [
+        "Attack",
+        "Rupture"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/pulchra"
+    },
+    "trigger": {
+      "specialties": [
+        "Attack"
+      ],
+      "sameAttribute": true,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/trigger"
+    },
+    "dialyn": {
+      "specialties": [
+        "Attack",
+        "Rupture"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/dialyn"
+    },
+    "aria": {
+      "specialties": [
+        "Stun",
+        "Support"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/aria"
+    },
+    "nangong": {
+      "specialties": [
+        "Anomaly"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/nangong-yu"
+    },
+    "promeia": {
+      "specialties": [
+        "Anomaly",
+        "Support"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/promeia"
+    },
+    "remielle": {
+      "specialties": [
+        "Anomaly"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/remielle"
+    },
+    "phoenix": {
+      "specialties": [
+        "Anomaly"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/phoenix"
+    },
+    "lucy": {
+      "specialties": [
+        "Rupture"
+      ],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/lucy"
+    },
+    "lycaon": {
+      "specialties": [
+        "Anomaly"
+      ],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/lycaon"
+    },
+    "koleda": {
+      "specialties": [
+        "Rupture",
+        "Armorer"
+      ],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/koleda"
+    },
+    "piper": {
+      "specialties": [],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/piper"
+    },
+    "ellen-joe": {
+      "specialties": [
+        "Stun"
+      ],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/ellen"
+    },
+    "yidhari": {
+      "specialties": [
+        "Stun",
+        "Support"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/yidhari"
+    },
+    "sigrid": {
+      "specialties": [
+        "Support",
+        "Stun"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/sigrid"
+    },
+    "harumasa": {
+      "specialties": [
+        "Stun",
+        "Anomaly"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/harumasa"
+    },
+    "soldier-11": {
+      "specialties": [],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/soldier-11"
+    },
+    "orphie": {
+      "specialties": [
+        "Stun",
+        "Support"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/orphie-and-magus"
+    },
+    "hugo": {
+      "specialties": [
+        "Stun"
+      ],
+      "sameAttribute": true,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/hugo"
+    },
+    "severian": {
+      "specialties": [
+        "Support",
+        "Stun"
+      ],
+      "sameAttribute": false,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/severian"
+    }
+  },
+  "templates": [
+    {
+      "id": "team-1",
+      "agents": [
+        "miyabi",
+        "yanagi",
+        "soukaku"
+      ],
+      "reason": "Disorder generation and Ice-oriented support; shared Section 6 faction helps activation.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/miyabi",
+        "https://www.prydwen.gg/zenless/characters/yanagi",
+        "https://www.prydwen.gg/zenless/characters/soukaku"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-2",
+      "agents": [
+        "miyabi",
+        "yanagi",
+        "yuzuha"
+      ],
+      "reason": "Disorder generation with an Anomaly-focused buffer.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/miyabi",
+        "https://www.prydwen.gg/zenless/characters/yanagi",
+        "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-3",
+      "agents": [
+        "miyabi",
+        "vivian",
+        "yuzuha"
+      ],
+      "reason": "Off-field Anomaly contribution and Disorder with Anomaly support.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/miyabi",
+        "https://www.prydwen.gg/zenless/characters/vivian",
+        "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-4",
+      "agents": [
+        "miyabi",
+        "burnice",
+        "yuzuha"
+      ],
+      "reason": "Off-field Fire Anomaly helps trigger Disorder; Yuzuha supports buildup.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/miyabi",
+        "https://www.prydwen.gg/zenless/characters/burnice",
+        "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-5",
+      "agents": [
+        "zhu-yuan",
+        "qingyi",
+        "nicole"
+      ],
+      "reason": "Stun burst, DEF reduction and Ether damage support.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/zhu-yuan",
+        "https://www.prydwen.gg/zenless/characters/qingyi",
+        "https://www.prydwen.gg/zenless/characters/nicole-demara"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-6",
+      "agents": [
+        "zhu-yuan",
+        "qingyi",
+        "astra-yao"
+      ],
+      "reason": "Qingyi creates burst windows and Astra supplies buffs and assists.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/zhu-yuan",
+        "https://www.prydwen.gg/zenless/characters/qingyi",
+        "https://www.prydwen.gg/zenless/characters/astra-yao"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-7",
+      "agents": [
+        "zhu-yuan",
+        "trigger",
+        "astra-yao"
+      ],
+      "reason": "Off-field stun contribution leaves more field time for Zhu Yuan.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/zhu-yuan",
+        "https://www.prydwen.gg/zenless/characters/trigger",
+        "https://www.prydwen.gg/zenless/characters/astra-yao"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-8",
+      "agents": [
+        "zhu-yuan",
+        "anby",
+        "nicole"
+      ],
+      "reason": "Accessible stunner and Ether support; Anby's Additional Ability is supplied by Nicole.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/anby-demara",
+        "https://www.prydwen.gg/zenless/characters/zhu-yuan",
+        "https://www.prydwen.gg/zenless/characters/nicole-demara"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-9",
+      "agents": [
+        "evelyn",
+        "lighter",
+        "astra-yao"
+      ],
+      "reason": "Fire resistance reduction and extended stun opportunities; extra Chain Attacks.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/evelyn",
+        "https://www.prydwen.gg/zenless/characters/lighter",
+        "https://www.prydwen.gg/zenless/characters/astra-yao"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-10",
+      "agents": [
+        "evelyn",
+        "koleda",
+        "lucy"
+      ],
+      "reason": "Fire burst with Chain Attack and ATK support; lower-rarity/permanent alternatives.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/evelyn",
+        "https://www.prydwen.gg/zenless/characters/koleda",
+        "https://www.prydwen.gg/zenless/characters/lucy"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-11",
+      "agents": [
+        "evelyn",
+        "dialyn",
+        "astra-yao"
+      ],
+      "reason": "Stun amplification and Chain-to-Ultimate conversion suit Evelyn's burst.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/evelyn",
+        "https://www.prydwen.gg/zenless/characters/dialyn",
+        "https://www.prydwen.gg/zenless/characters/astra-yao"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-12",
+      "agents": [
+        "yixuan",
+        "ju-fufu",
+        "pan-yinhu"
+      ],
+      "reason": "Sheer Force support and stun/Decibel synergy; Pan should follow the carry in squad order.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/yixuan",
+        "https://www.prydwen.gg/zenless/characters/ju-fufu",
+        "https://www.prydwen.gg/zenless/characters/pan-yinhu"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-13",
+      "agents": [
+        "yixuan",
+        "pan-yinhu",
+        "astra-yao"
+      ],
+      "reason": "Sheer Force support plus Astra's general buffs; no dedicated stunner.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/yixuan",
+        "https://www.prydwen.gg/zenless/characters/pan-yinhu",
+        "https://www.prydwen.gg/zenless/characters/astra-yao"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-14",
+      "agents": [
+        "yixuan",
+        "pan-yinhu",
+        "yuzuha"
+      ],
+      "reason": "Sheer Force support plus Yuzuha's general buffs; no dedicated stunner.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/yixuan",
+        "https://www.prydwen.gg/zenless/characters/pan-yinhu",
+        "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-15",
+      "agents": [
+        "alice",
+        "vivian",
+        "yuzuha"
+      ],
+      "reason": "Physical Assault and off-field Ether Anomaly for Disorder.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/alice",
+        "https://www.prydwen.gg/zenless/characters/vivian",
+        "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-16",
+      "agents": [
+        "alice",
+        "burnice",
+        "yuzuha"
+      ],
+      "reason": "Physical Assault with Fire Anomaly and Anomaly support.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/alice",
+        "https://www.prydwen.gg/zenless/characters/burnice",
+        "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-17",
+      "agents": [
+        "jane-doe",
+        "vivian",
+        "yuzuha"
+      ],
+      "reason": "Assault-focused carry plus off-field Anomaly and buildup support.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/jane-doe",
+        "https://www.prydwen.gg/zenless/characters/vivian",
+        "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-18",
+      "agents": [
+        "jane-doe",
+        "burnice",
+        "yuzuha"
+      ],
+      "reason": "Assault-focused carry plus off-field Fire Anomaly.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/jane-doe",
+        "https://www.prydwen.gg/zenless/characters/burnice",
+        "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-19",
+      "agents": [
+        "yanagi",
+        "vivian",
+        "yuzuha"
+      ],
+      "reason": "Disorder-oriented team with off-field Ether Anomaly.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/yanagi",
+        "https://www.prydwen.gg/zenless/characters/vivian",
+        "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-20",
+      "agents": [
+        "aria",
+        "nangong",
+        "sunna"
+      ],
+      "reason": "Faction team with Anomaly-focused stun and support.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/aria",
+        "https://www.prydwen.gg/zenless/characters/nangong-yu",
+        "https://www.prydwen.gg/zenless/characters/sunna"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-21",
+      "agents": [
+        "piper",
+        "burnice",
+        "lucy"
+      ],
+      "reason": "Sons of Calydon Anomaly team with ATK support.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/piper",
+        "https://www.prydwen.gg/zenless/characters/burnice",
+        "https://www.prydwen.gg/zenless/characters/lucy"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-22",
+      "agents": [
+        "ellen-joe",
+        "lycaon",
+        "soukaku"
+      ],
+      "reason": "Ice damage, stun and Ice resistance reduction; classic Ice team.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/ellen",
+        "https://www.prydwen.gg/zenless/characters/lycaon",
+        "https://www.prydwen.gg/zenless/characters/soukaku"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-23",
+      "agents": [
+        "ellen-joe",
+        "lighter",
+        "soukaku"
+      ],
+      "reason": "Ice carry benefits from Lighter's Ice support and Soukaku's buffs.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/ellen",
+        "https://www.prydwen.gg/zenless/characters/lighter",
+        "https://www.prydwen.gg/zenless/characters/soukaku"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-24",
+      "agents": [
+        "soldier-11",
+        "lighter",
+        "lucy"
+      ],
+      "reason": "Fire damage and stun burst with accessible ATK support.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/soldier-11",
+        "https://www.prydwen.gg/zenless/characters/lighter",
+        "https://www.prydwen.gg/zenless/characters/lucy"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-25",
+      "agents": [
+        "soldier-11",
+        "koleda",
+        "lucy"
+      ],
+      "reason": "Fire stun and ATK support using permanent/A-rank teammates.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/soldier-11",
+        "https://www.prydwen.gg/zenless/characters/koleda",
+        "https://www.prydwen.gg/zenless/characters/lucy"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-26",
+      "agents": [
+        "billy",
+        "anby",
+        "nicole"
+      ],
+      "reason": "Cunning Hares team with stun, DEF reduction and shared faction.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/billy-kid",
+        "https://www.prydwen.gg/zenless/characters/anby-demara",
+        "https://www.prydwen.gg/zenless/characters/nicole-demara"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-27",
+      "agents": [
+        "harumasa",
+        "qingyi",
+        "astra-yao"
+      ],
+      "reason": "Electric burst damage in stun windows with general support.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/harumasa",
+        "https://www.prydwen.gg/zenless/characters/qingyi",
+        "https://www.prydwen.gg/zenless/characters/astra-yao"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-28",
+      "agents": [
+        "yidhari",
+        "dialyn",
+        "pan-yinhu"
+      ],
+      "reason": "Rupture carry with stun support and Sheer Force buffs.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/yidhari",
+        "https://www.prydwen.gg/zenless/characters/dialyn",
+        "https://www.prydwen.gg/zenless/characters/pan-yinhu"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    },
+    {
+      "id": "team-29",
+      "agents": [
+        "velina",
+        "vivian",
+        "yuzuha"
+      ],
+      "reason": "Wind Vortex and Anomaly support; field-time constraints may make this awkward.",
+      "sources": [
+        "https://www.prydwen.gg/zenless/characters/velina",
+        "https://www.prydwen.gg/zenless/characters/vivian",
+        "https://www.prydwen.gg/zenless/characters/ukinami-yuzuha"
+      ],
+      "confidence": "curated guide-based candidate; not comparative DPS evidence"
+    }
+  ]
+}

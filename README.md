@@ -1,4 +1,4 @@
-# ZZZ Account Optimizer (ZAO) — v0.4 foundation
+# ZZZ Account Optimizer (ZAO) — v0.5 foundation
 
 Open `index.html` directly in a modern browser. No installation, account, network access, server, or credentials required. Alternatively serve the folder with `python -m http.server 8000` and visit `http://localhost:8000`. Browser storage is origin-specific; export a JSON backup before moving between file URLs, servers, or devices.
 
@@ -37,3 +37,6 @@ Partial reference-backed Agent defaults are keyed by existing catalog IDs; saved
 
 ## v0.4: Version 3.4 roster and Agent growth
 All 65 seed identities populated, with Kafka marked upcoming (2027-01-01), Robin released and free claim noted, and Pyrois I-Rank / nonstandard costs excluded. No automatic ownership or save migration. Two separately announced future Agents tracked outside the catalog. Review date 2026-12-11; pool does not describe customized channels. Sources may still disagree; all fields editable. Growth page calculates standard Core node costs (confirmed mappings or manual material selections), EXP and equivalent logs. Unknown within-level EXP assumes zero; no training Denny, mixed log optimization, or special growth costs. Four officially named v3.2/v3.4 missing art items recorded. Run `node tests/growth.cjs` plus existing tests after syncing. Full browser testing pending.
+
+## v0.5: Team analyzer research preview
+41 reviewed Additional Ability predicates, 29 curated candidates, level readiness sorting, owned roster filtering, an arbitrary three-Agent activation inspector, exhaustive allocation of up to three non-overlapping curated squads, and one-missing-Agent opportunities. This is not a combat ranking, full combination generator, or challenge-specific simulation. No W-Engine or Mindscape acquisition assumed. Sources are per rule and candidate; candidate explanations summarize guide-based interactions, not measured damage. Same-attribute checks exact names only. Additional Core Skill mappings use named material guides. Run `node tests/teams.cjs` and existing tests after syncing. Browser interaction testing remains outstanding.

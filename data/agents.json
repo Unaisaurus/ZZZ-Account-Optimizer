@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.4.0",
+  "version": "0.5.0",
   "reviewed": "2026-12-11",
   "scope": "All 65 original catalog identities populated using current public references. 64 released at review date, Kafka upcoming. Pool indicates baseline acquisition, not customized channel eligibility; identity defaults are editable. Special material families require in-game confirmation. No beta kit assumptions.",
   "records": {
@@ -1196,13 +1196,13 @@
       "expert": "Higher Dimensional Data: Deep Erosion Circuit",
       "weekly": "Timeworn Husk",
       "source": "https://www.zzz-build.com/agents/remielle/materials",
-      "status": "prior mapping; needs exact name confirmation"
+      "status": "reference-backed"
     },
     "seed": {
       "expert": "Higher Dimensional Data: Mortal Cleave",
       "weekly": "Exuvia of Refinement",
       "source": "https://www.zzz-build.com/agents/seed/materials",
-      "status": "prior mapping; needs exact name confirmation"
+      "status": "reference-backed"
     },
     "sunbringer": {
       "expert": "Higher Dimensional Data: Tattered Dreamveil",
@@ -1250,6 +1250,102 @@
       "expert": "Higher Dimensional Data: Thunderous Dragon",
       "weekly": "Finale Dance Shoes",
       "source": "https://www.pockettactics.com/zenless-zone-zero/astra-yao",
+      "status": "reference-backed"
+    },
+    "yanagi": {
+      "expert": "Higher Dimensional Data: Destructive Advance",
+      "weekly": "Living Drive",
+      "source": "https://www.zzz-build.com/agents/yanagi/materials",
+      "status": "reference-backed"
+    },
+    "zhu-yuan": {
+      "expert": "Higher Dimensional Data: Ethereal Pursuit",
+      "weekly": "Living Drive",
+      "source": "https://www.zzz-build.com/agents/zhuyuan/materials",
+      "status": "reference-backed"
+    },
+    "evelyn": {
+      "expert": "Higher Dimensional Data: Steel Malice",
+      "weekly": "Scarlet Engine",
+      "source": "https://www.zzz-build.com/agents/evelyn/materials",
+      "status": "reference-backed"
+    },
+    "yixuan": {
+      "expert": "Higher Dimensional Data: Miasmic Elytron",
+      "weekly": "Exuvia of Refinement",
+      "source": "https://www.zzz-build.com/agents/yi-xuan/materials",
+      "status": "reference-backed"
+    },
+    "ju-fufu": {
+      "expert": "Higher Dimensional Data: Miasmic Elytron",
+      "weekly": "Exuvia of Refinement",
+      "source": "https://www.zzz-build.com/agents/ju-fufu/materials",
+      "status": "reference-backed"
+    },
+    "pan-yinhu": {
+      "expert": "Higher Dimensional Data: Miasmic Elytron",
+      "weekly": "Exuvia of Refinement",
+      "source": "https://www.zzz-build.com/agents/pan-yinhu/materials",
+      "status": "reference-backed"
+    },
+    "trigger": {
+      "expert": "Higher Dimensional Data: Mortal Cleave",
+      "weekly": "Ferocious Grip",
+      "source": "https://www.zzz-build.com/agents/trigger/materials",
+      "status": "reference-backed"
+    },
+    "norma": {
+      "expert": "Higher Dimensional Data: Deep Erosion Circuit",
+      "weekly": "Timeworn Husk",
+      "source": "https://www.zzz-build.com/agents/norma/materials",
+      "status": "reference-backed"
+    },
+    "cissia": {
+      "expert": "Higher Dimensional Data: Bloodstained Miasma Feather",
+      "weekly": "Exuvia of Refinement",
+      "source": "https://www.zzz-build.com/agents/cissia/materials",
+      "status": "reference-backed"
+    },
+    "lighter": {
+      "expert": "Higher Dimensional Data: Crimson Awe",
+      "weekly": "Scarlet Engine",
+      "source": "https://www.zzz-build.com/agents/lighter/materials",
+      "status": "reference-backed"
+    },
+    "dialyn": {
+      "expert": "Higher Dimensional Data: Stealth Phantom",
+      "weekly": "Exuvia of Refinement",
+      "source": "https://www.zzz-build.com/agents/dialyn/materials",
+      "status": "reference-backed"
+    },
+    "phoenix": {
+      "expert": "Higher Dimensional Data: Bloodstained Miasma Feather",
+      "weekly": "Counterfeit Nucleus",
+      "source": "https://www.zzz-build.com/agents/phoenix/materials",
+      "status": "reference-backed"
+    },
+    "rina": {
+      "expert": "Higher Dimensional Data: Destructive Advance",
+      "weekly": "Finale Dance Shoes",
+      "source": "https://www.zzz-build.com/agents/rina/materials",
+      "status": "reference-backed"
+    },
+    "severian": {
+      "expert": "Higher Dimensional Data: Imitation Core",
+      "weekly": "Timeworn Husk",
+      "source": "https://www.zzz-build.com/agents/severian/materials",
+      "status": "reference-backed"
+    },
+    "aria": {
+      "expert": "Higher Dimensional Data: Falling Fist",
+      "weekly": "Clouded Crystalline Substance",
+      "source": "https://www.zzz-build.com/agents/aria/materials",
+      "status": "reference-backed"
+    },
+    "corin": {
+      "expert": "Higher Dimensional Data: Crimson Awe",
+      "weekly": "Finale Dance Shoes",
+      "source": "https://www.zzz-build.com/agents/corin/materials",
       "status": "reference-backed"
     }
   },
