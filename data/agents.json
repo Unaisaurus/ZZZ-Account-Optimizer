@@ -1,0 +1,934 @@
+{
+  "schema": 1,
+  "version": "0.3.0",
+  "reviewed": "2026-12-11",
+  "scope": "Partial reference-backed identity defaults, not a complete verified v3.4 roster. Pool is baseline, not current banner status; manual entries take precedence. No kit or synergy data.",
+  "records": {
+    "anby": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Electric",
+      "specialty": "Stun",
+      "faction": "Cunning Hares",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "nicole": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Ether",
+      "specialty": "Support",
+      "faction": "Cunning Hares",
+      "chipFamily": "Ether",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "corin": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Physical",
+      "specialty": "Attack",
+      "faction": "Victoria Housekeeping Co.",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "billy": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Physical",
+      "specialty": "Attack",
+      "faction": "Cunning Hares",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "anton": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Electric",
+      "specialty": "Attack",
+      "faction": "Belobog Heavy Industries",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "ben": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Fire",
+      "specialty": "Defense",
+      "faction": "Belobog Heavy Industries",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "soukaku": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Ice",
+      "specialty": "Support",
+      "faction": "Hollow Special Operations Section 6",
+      "chipFamily": "Freeze",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "lucy": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Fire",
+      "specialty": "Support",
+      "faction": "Sons of Calydon",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "seth": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Electric",
+      "specialty": "Defense",
+      "faction": "Criminal Investigation Special Response Team",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "nekomata": {
+      "rank": "S",
+      "pool": "Permanent",
+      "attribute": "Physical",
+      "specialty": "Attack",
+      "faction": "Cunning Hares",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "soldier-11": {
+      "rank": "S",
+      "pool": "Permanent",
+      "attribute": "Fire",
+      "specialty": "Attack",
+      "faction": "Obol Squad",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "miyabi": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Frost",
+      "specialty": "Anomaly",
+      "faction": "Hollow Special Operations Section 6",
+      "chipFamily": "Freeze",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "koleda": {
+      "rank": "S",
+      "pool": "Permanent",
+      "attribute": "Fire",
+      "specialty": "Stun",
+      "faction": "Belobog Heavy Industries",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "lycaon": {
+      "rank": "S",
+      "pool": "Permanent",
+      "attribute": "Ice",
+      "specialty": "Stun",
+      "faction": "Victoria Housekeeping Co.",
+      "chipFamily": "Freeze",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "lighter": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Fire",
+      "specialty": "Stun",
+      "faction": "Sons of Calydon",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "grace": {
+      "rank": "S",
+      "pool": "Permanent",
+      "attribute": "Electric",
+      "specialty": "Anomaly",
+      "faction": "Belobog Heavy Industries",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "piper": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Physical",
+      "specialty": "Anomaly",
+      "faction": "Sons of Calydon",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "ellen-joe": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ice",
+      "specialty": "Attack",
+      "faction": "Victoria Housekeeping Co.",
+      "chipFamily": "Freeze",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "harumasa": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Electric",
+      "specialty": "Attack",
+      "faction": "Hollow Special Operations Section 6",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "rina": {
+      "rank": "S",
+      "pool": "Permanent",
+      "attribute": "Electric",
+      "specialty": "Support",
+      "faction": "Victoria Housekeeping Co.",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "yanagi": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Electric",
+      "specialty": "Anomaly",
+      "faction": "Hollow Special Operations Section 6",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "zhu-yuan": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ether",
+      "specialty": "Attack",
+      "faction": "Criminal Investigation Special Response Team",
+      "chipFamily": "Ether",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "qingyi": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Electric",
+      "specialty": "Stun",
+      "faction": "Criminal Investigation Special Response Team",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "caesar": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Physical",
+      "specialty": "Defense",
+      "faction": "Sons of Calydon",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "burnice": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Fire",
+      "specialty": "Anomaly",
+      "faction": "Sons of Calydon",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "jane-doe": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Physical",
+      "specialty": "Anomaly",
+      "faction": "Criminal Investigation Special Response Team",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "pulchra": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Physical",
+      "specialty": "Stun",
+      "faction": "Sons of Calydon",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "astra-yao": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ether",
+      "specialty": "Support",
+      "faction": "Stars of Lyra",
+      "chipFamily": "Ether",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "evelyn": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Fire",
+      "specialty": "Attack",
+      "faction": "Stars of Lyra",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "hugo": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ice",
+      "specialty": "Attack",
+      "faction": "Mockingbird",
+      "chipFamily": "Freeze",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "vivian": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ether",
+      "specialty": "Anomaly",
+      "faction": "Mockingbird",
+      "chipFamily": "Ether",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "trigger": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Electric",
+      "specialty": "Stun",
+      "faction": "Obol Squad",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "yixuan": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Auric Ink",
+      "specialty": "Rupture",
+      "faction": "Yunkui Summit",
+      "chipFamily": "Ether",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "soldier-0-anby": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Electric",
+      "specialty": "Attack",
+      "faction": "Obol Squad",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "ju-fufu": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Fire",
+      "specialty": "Stun",
+      "faction": "Yunkui Summit",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "yuzuha": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Physical",
+      "specialty": "Support",
+      "faction": "Spook Shack",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "pan-yinhu": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Physical",
+      "specialty": "Defense",
+      "faction": "Yunkui Summit",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "alice": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Physical",
+      "specialty": "Anomaly",
+      "faction": "Spook Shack",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "orphie": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Fire",
+      "specialty": "Attack",
+      "faction": "Obol Squad",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "seed": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Electric",
+      "specialty": "Attack",
+      "faction": "Obol Squad",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "zhao": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ice",
+      "specialty": "Defense",
+      "faction": "Krampus Compliance Authority",
+      "chipFamily": "Freeze",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "sunna": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Physical",
+      "specialty": "Support",
+      "faction": "Angels of Delusion",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "dialyn": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Physical",
+      "specialty": "Stun",
+      "faction": "Krampus Compliance Authority",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "lucia": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ether",
+      "specialty": "Support",
+      "faction": "Spook Shack",
+      "chipFamily": "Ether",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "cissia": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Electric",
+      "specialty": "Attack",
+      "faction": "Metropolitan Order Division",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "starlight-billy": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Physical",
+      "specialty": "Rupture",
+      "faction": "Cunning Hares",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "sunbringer": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Genesis Flare",
+      "specialty": "Armorer",
+      "faction": "Roscaelifer",
+      "chipFamily": null,
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "robin": {
+      "rank": "S",
+      "pool": "",
+      "attribute": "Ether",
+      "specialty": "Defense",
+      "faction": "Unknown Realm",
+      "chipFamily": "Ether",
+      "status": "announced in v3.4; availability/pool unverified",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    },
+    "kafka": {
+      "rank": "S",
+      "pool": "",
+      "attribute": "Electric",
+      "specialty": "Anomaly",
+      "faction": "Unknown Realm",
+      "chipFamily": "Shock",
+      "status": "announced in v3.4; availability/pool unverified",
+      "sources": [
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://astravoy.net/zzz/agents",
+        "https://www.zzzlore.com/agents",
+        "https://zzz.analytics.moe/wiki/agents/",
+        "https://ultimatepicker.com/zzz/",
+        "https://zenless.hoyoverse.com/en-us/news/167559"
+      ]
+    }
+  },
+  "unreviewed": [
+    {
+      "id": "manato",
+      "name": "Manato"
+    },
+    {
+      "id": "aria",
+      "name": "Aria"
+    },
+    {
+      "id": "banyue",
+      "name": "Banyue"
+    },
+    {
+      "id": "ye-shunguang",
+      "name": "Ye Shunguang"
+    },
+    {
+      "id": "yidhari",
+      "name": "Yidhari"
+    },
+    {
+      "id": "nangong",
+      "name": "Nangong"
+    },
+    {
+      "id": "promeia",
+      "name": "Promeia"
+    },
+    {
+      "id": "velina",
+      "name": "Velina"
+    },
+    {
+      "id": "norma",
+      "name": "Norma"
+    },
+    {
+      "id": "remielle",
+      "name": "Remielle"
+    },
+    {
+      "id": "sigrid",
+      "name": "Sigrid"
+    },
+    {
+      "id": "pyrois",
+      "name": "Pyrois"
+    },
+    {
+      "id": "claret",
+      "name": "Claret"
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix"
+    },
+    {
+      "id": "roxy",
+      "name": "Roxy"
+    },
+    {
+      "id": "severian",
+      "name": "Severian"
+    }
+  ],
+  "coreMaterials": {
+    "zhao": {
+      "expert": "Higher Dimensional Data: Spiked Corruption Core",
+      "weekly": "Clouded Crystalline Substance",
+      "source": "https://www.zzz-build.com/agents/zhao/materials"
+    },
+    "sunna": {
+      "expert": "Higher Dimensional Data: Bloodstained Miasma Feathers",
+      "weekly": "Clouded Crystalline Substance",
+      "source": "https://allthings.how/all-sunna-materials-for-promotion-skills-core-skills-and-w-engine-in-zenless-zone-zero/"
+    },
+    "promeia": {
+      "expert": "Higher Dimensional Data: Toxic Edge",
+      "weekly": "Marrow-Draining Thorn",
+      "source": "https://www.zzz-build.com/agents/promeia/materials"
+    },
+    "remielle": {
+      "expert": "Higher Dimensional Data: Deep Erosion Circuit",
+      "weekly": "Timeworn Husk",
+      "source": "https://www.zzz-build.com/agents/remielle/materials"
+    },
+    "seed": {
+      "expert": "Higher Dimensional Data: Mortal Cleave",
+      "weekly": "Exuvia of Refinement",
+      "source": "https://www.zzz-build.com/agents/seed/materials"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "reviewed": "2026-12-11",
+  "scope": "Standard Agent promotion cap unlocks only; does not include EXP/training, crafting, substitutes, or prerequisite Inter-Knot levels.",
+  "sources": [
+    "https://www.icy-veins.com/zenless-zone-zero/agent-leveling",
+    "https://www.zzz-build.com/agents/zhao/materials",
+    "https://www.gamermir.com/zenless-zone-zero/articles/zenless-zone-zero-sunbringer-core-skill-materials",
+    "https://zzz.gg/items"
+  ],
+  "highSeals": {
+    "Attack": "Pioneer's Certification Seal",
+    "Stun": "Buster Certification Seal",
+    "Anomaly": "Controller Certification Seal",
+    "Support": "Ruler Certification Seal",
+    "Defense": "Defender Certification Seal",
+    "Rupture": "Arbiter Certification Seal",
+    "Armorer": "Bladebearer Certification Seal"
+  },
+  "steps": [
+    {
+      "cap": 20,
+      "tier": "Basic",
+      "quantity": 4,
+      "denny": 24000
+    },
+    {
+      "cap": 30,
+      "tier": "Advanced",
+      "quantity": 12,
+      "denny": 56000
+    },
+    {
+      "cap": 40,
+      "tier": "Advanced",
+      "quantity": 20,
+      "denny": 120000
+    },
+    {
+      "cap": 50,
+      "tier": "High",
+      "quantity": 10,
+      "denny": 200000
+    },
+    {
+      "cap": 60,
+      "tier": "High",
+      "quantity": 20,
+      "denny": 400000
+    }
+  ]
+}

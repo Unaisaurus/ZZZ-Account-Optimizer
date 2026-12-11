@@ -1,4 +1,4 @@
-# ZZZ Account Optimizer (ZAO) — v0.2 foundation
+# ZZZ Account Optimizer (ZAO) — v0.3 foundation
 
 Open `index.html` directly in a modern browser. No installation, account, network access, server, or credentials required. Alternatively serve the folder with `python -m http.server 8000` and visit `http://localhost:8000`. Browser storage is origin-specific; export a JSON backup before moving between file URLs, servers, or devices.
 
@@ -31,3 +31,6 @@ Unofficial fan project; not affiliated with HoYoverse.
 
 ## v0.2: Combat skill investment calculator
 Select an owned Agent, confirm the chip family, and set each base skill target or leave it excluded. The app totals published standard per-level costs, subtracts recorded inventory without treating unknown quantities as zero, and flags incomplete starting data. This does not account for Agent-level prerequisites, promotion, Core Skill, EXP, material crafting or farm rates. The table has source URLs and a review date in `data/skill-costs.json`. The reviewed source is not proof of every current patch exception; special attribute chip families require confirmation. Run `node scripts/sync-data.cjs` after editing the table and `node tests/logic.cjs` before committing. Personal save schema and key are unchanged.
+
+## v0.3: Agent identities and promotions
+Partial reference-backed Agent defaults are keyed by existing catalog IDs; saved user values take precedence. Unreviewed entries remain available for manual entry, not treated as verified. See `data/agents.json` for sources and coverage, including five example Core Skill material mappings (not a Core Skill cost calculator). Promotions calculate incremental standard cap unlocks for all seven specialties and show raw inventory shortfalls. EXP and training costs, substitutions, crafting, full kit data, active banner availability and current-patch exceptions remain unverified. Run `node scripts/sync-data.cjs`, `node tests/logic.cjs`, and `node tests/promotions.cjs` after data edits. Save schema unchanged.
