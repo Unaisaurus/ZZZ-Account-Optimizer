@@ -1,4 +1,4 @@
-# ZZZ Account Optimizer (ZAO) — v0.5 foundation
+# ZZZ Account Optimizer (ZAO) — v0.6 foundation
 
 Open `index.html` directly in a modern browser. No installation, account, network access, server, or credentials required. Alternatively serve the folder with `python -m http.server 8000` and visit `http://localhost:8000`. Browser storage is origin-specific; export a JSON backup before moving between file URLs, servers, or devices.
 
@@ -40,3 +40,6 @@ All 65 seed identities populated, with Kafka marked upcoming (2027-01-01), Robin
 
 ## v0.5: Team analyzer research preview
 41 reviewed Additional Ability predicates, 29 curated candidates, level readiness sorting, owned roster filtering, an arbitrary three-Agent activation inspector, exhaustive allocation of up to three non-overlapping curated squads, and one-missing-Agent opportunities. This is not a combat ranking, full combination generator, or challenge-specific simulation. No W-Engine or Mindscape acquisition assumed. Sources are per rule and candidate; candidate explanations summarize guide-based interactions, not measured damage. Same-attribute checks exact names only. Additional Core Skill mappings use named material guides. Run `node tests/teams.cjs` and existing tests after syncing. Browser interaction testing remains outstanding.
+
+## v0.6: Equipment compatibility and build review
+Partial W-Engine specialties, 31 Bangboo conditions, 26 Drive Disc set records and 10 character guide examples. Build review shows existing copies, assignments, set bonuses, and recorded investment; team cards display build snapshots, duplicate nonstacking 4-piece effects and owned Bangboo conditions. Bangboo selections are not globally allocated and not damage rankings. Special element matching remains unknown, not false. No assumed new W-Engine purchases. Source coverage is incomplete and effect strength/uptime not calculated. Run `node tests/equipment.cjs` and existing tests. Save schema unchanged.

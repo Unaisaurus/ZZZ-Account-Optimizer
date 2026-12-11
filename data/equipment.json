@@ -1,0 +1,1001 @@
+{
+  "schema": 1,
+  "version": "0.6.0",
+  "reviewed": "2026-12-11",
+  "patch": "3.4",
+  "scope": "Partial specialty compatibility, guide examples, Bangboo squad requirements and disc set detection. Source snapshots differ in age; not a full patch-complete equipment database. Exact attribute matching; special equivalences are marked unknown. No passive uptime, damage simulation, or purchase recommendations.",
+  "engines": {
+    "lunar-pleniluna": {
+      "name": "[Lunar] Pleniluna",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "lunar-decrescent": {
+      "name": "[Lunar] Decrescent",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "lunar-noviluna": {
+      "name": "[Lunar] Noviluna",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "street-superstar": {
+      "name": "Street Superstar",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "starlight-engine": {
+      "name": "Starlight Engine",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "housekeeper": {
+      "name": "Housekeeper",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "starlight-engine-replica": {
+      "name": "Starlight Engine Replica",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "drill-rig-red-axis": {
+      "name": "Drill Rig - Red Axis",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "cannon-rotor": {
+      "name": "Cannon Rotor",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "steel-cushion": {
+      "name": "Steel Cushion",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "the-brimstone": {
+      "name": "The Brimstone",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "deep-sea-visitor": {
+      "name": "Deep Sea Visitor",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "riot-suppressor-mark-vi": {
+      "name": "Riot Suppressor Mark VI",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "gilded-blossom": {
+      "name": "Gilded Blossom",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "zanshin-herb-case": {
+      "name": "Zanshin Herb Case",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "marcato-desire": {
+      "name": "Marcato Desire",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "heartstring-nocturne": {
+      "name": "Heartstring Nocturne",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "severed-innocence": {
+      "name": "Severed Innocence",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "myriad-eclipse": {
+      "name": "Myriad Eclipse",
+      "specialty": "Attack",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "vortex-revolver": {
+      "name": "[Vortex] Revolver",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "vortex-arrow": {
+      "name": "[Vortex] Arrow",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "vortex-hatchet": {
+      "name": "[Vortex] Hatchet",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "steam-oven": {
+      "name": "Steam Oven",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "precious-fossilized-core": {
+      "name": "Precious Fossilized Core",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "demara-battery-mark-ii": {
+      "name": "Demara Battery Mark II",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "six-shooter": {
+      "name": "Six Shooter",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "hellfire-gears": {
+      "name": "Hellfire Gears",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "the-restrained": {
+      "name": "The Restrained",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "ice-jade-teapot": {
+      "name": "Ice-Jade Teapot",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "blazing-laurel": {
+      "name": "Blazing Laurel",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "spectral-gaze": {
+      "name": "Spectral Gaze",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "box-cutter": {
+      "name": "Box Cutter",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "roaring-fur-nace": {
+      "name": "Roaring Fur-nace",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "reel-projector": {
+      "name": "Reel Projector",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "neon-fantasies": {
+      "name": "Neon Fantasies",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "the-simmering-pot": {
+      "name": "The Simmering Pot",
+      "specialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "magnetic-storm-alpha": {
+      "name": "[Magnetic Storm] Alpha",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "magnetic-storm-bravo": {
+      "name": "[Magnetic Storm] Bravo",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "magnetic-storm-charlie": {
+      "name": "[Magnetic Storm] Charlie",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "rainforest-gourmet": {
+      "name": "Rainforest Gourmet",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "weeping-gemini": {
+      "name": "Weeping Gemini",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "electro-lip-gloss": {
+      "name": "Electro-Lip Gloss",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "roaring-ride": {
+      "name": "Roaring Ride",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "fusion-compiler": {
+      "name": "Fusion Compiler",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "sharpened-stinger": {
+      "name": "Sharpened Stinger",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "flamemaker-shaker": {
+      "name": "Flamemaker Shaker",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "timeweaver": {
+      "name": "Timeweaver",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "hailstorm-shrine": {
+      "name": "Hailstorm Shrine",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "flight-of-fancy": {
+      "name": "Flight of Fancy",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "frostfall-sickle": {
+      "name": "Frostfall Sickle",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "joyau-dore": {
+      "name": "Joyau Dore",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "ode-of-resurrected-wings": {
+      "name": "Ode of Resurrected Wings",
+      "specialty": "Anomaly",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "reverb-mark-i": {
+      "name": "[Reverb] Mark I",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "reverb-mark-ii": {
+      "name": "[Reverb] Mark II",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "reverb-mark-iii": {
+      "name": "[Reverb] Mark III",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "slice-of-time": {
+      "name": "Slice of Time",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "the-vault": {
+      "name": "The Vault",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "bashful-demon": {
+      "name": "Bashful Demon",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "kaboom-the-cannon": {
+      "name": "Kaboom the Cannon",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "unfettered-game-ball": {
+      "name": "Unfettered Game Ball",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "weeping-cradle": {
+      "name": "Weeping Cradle",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "elegant-vanity": {
+      "name": "Elegant Vanity",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "metanukimorphosis": {
+      "name": "Metanukimorphosis",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "bellicose-blaze": {
+      "name": "Bellicose Blaze",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "thoughtbop": {
+      "name": "Thoughtbop",
+      "specialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "identity-base": {
+      "name": "[Identity] Base",
+      "specialty": "Defense",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "identity-inflection": {
+      "name": "[Identity] Inflection",
+      "specialty": "Defense",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "original-transmorpher": {
+      "name": "Original Transmorpher",
+      "specialty": "Defense",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "bunny-band": {
+      "name": "Bunny Band",
+      "specialty": "Defense",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "spring-embrace": {
+      "name": "Spring Embrace",
+      "specialty": "Defense",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "big-cylinder": {
+      "name": "Big Cylinder",
+      "specialty": "Defense",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "peacekeeper-specialized": {
+      "name": "Peacekeeper - Specialized",
+      "specialty": "Defense",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "tusks-of-fury": {
+      "name": "Tusks of Fury",
+      "specialty": "Defense",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "half-sugar-bunny": {
+      "name": "Half-Sugar Bunny",
+      "specialty": "Defense",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "cinder-cobalt": {
+      "name": "[Cinder] Cobalt",
+      "specialty": "Rupture",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "puzzle-sphere": {
+      "name": "Puzzle Sphere",
+      "specialty": "Rupture",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "radiowave-journey": {
+      "name": "Radiowave Journey",
+      "specialty": "Rupture",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "qingming-birdcage": {
+      "name": "Qingming Birdcage",
+      "specialty": "Rupture",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "kraken-s-cradle": {
+      "name": "Kraken's Cradle",
+      "specialty": "Rupture",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    },
+    "starlight-rider-faceplate": {
+      "name": "Starlight Rider Faceplate",
+      "specialty": "Rupture",
+      "source": "https://www.prydwen.gg/zenless/w-engines"
+    }
+  },
+  "bangboo": {
+    "agent-gulliver": {
+      "name": "Agent Gulliver",
+      "field": "faction",
+      "values": [
+        "Hollow Special Operations Section 6"
+      ],
+      "min": 2,
+      "utility": "Electric Anomaly and damage",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "amillion": {
+      "name": "Amillion",
+      "field": "faction",
+      "values": [
+        "Cunning Hares"
+      ],
+      "min": 2,
+      "utility": "Physical damage",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "avocaboo": {
+      "name": "Avocaboo",
+      "field": "specialty",
+      "values": [
+        "Support"
+      ],
+      "min": 1,
+      "utility": "Healing",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "baddieboo": {
+      "name": "Baddieboo",
+      "field": "specialty",
+      "values": [
+        "Anomaly"
+      ],
+      "min": 1,
+      "utility": "Fire damage",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "bagboo": {
+      "name": "Bagboo",
+      "field": "specialty",
+      "values": [
+        "Attack"
+      ],
+      "min": 1,
+      "utility": "Physical damage",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "bangvolver": {
+      "name": "Bangvolver",
+      "field": "attribute",
+      "values": [
+        "Physical"
+      ],
+      "min": 2,
+      "utility": "Physical Anomaly",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "belion": {
+      "name": "Belion",
+      "field": "faction",
+      "values": [
+        "Yunkui Summit"
+      ],
+      "min": 1,
+      "utility": "Physical damage; Ultimate-related cooldown",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "booressure": {
+      "name": "Booressure",
+      "field": "specialty",
+      "values": [
+        "Support"
+      ],
+      "min": 1,
+      "utility": "Energy",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "brawlerboo": {
+      "name": "Brawlerboo",
+      "field": "specialty",
+      "values": [
+        "Attack",
+        "Anomaly"
+      ],
+      "min": 1,
+      "utility": "Fire damage",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "butler": {
+      "name": "Butler",
+      "field": "faction",
+      "values": [
+        "Victoria Housekeeping Co."
+      ],
+      "min": 2,
+      "utility": "Energy",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "cryboo": {
+      "name": "Cryboo",
+      "field": "attribute",
+      "values": [
+        "Fire"
+      ],
+      "min": 2,
+      "utility": "Fire Anomaly",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "devilboo": {
+      "name": "Devilboo",
+      "field": "attribute",
+      "values": [
+        "Ether"
+      ],
+      "min": 2,
+      "utility": "Ether Anomaly",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "electroboo": {
+      "name": "Electroboo",
+      "field": "attribute",
+      "values": [
+        "Electric"
+      ],
+      "min": 2,
+      "utility": "Electric Anomaly",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "exploreboo": {
+      "name": "Exploreboo",
+      "field": "specialty",
+      "values": [
+        "Support"
+      ],
+      "min": 1,
+      "utility": "Random healing, shield or Energy Regen",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "knightboo": {
+      "name": "Knightboo",
+      "field": "specialty",
+      "values": [
+        "Support"
+      ],
+      "min": 1,
+      "utility": "Energy; conditional ATK buff",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "luckyboo": {
+      "name": "Luckyboo",
+      "field": "attribute",
+      "values": [
+        "Physical"
+      ],
+      "min": 2,
+      "utility": "Physical Anomaly",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "magnetiboo": {
+      "name": "Magnetiboo",
+      "field": "specialty",
+      "values": [
+        "Anomaly"
+      ],
+      "min": 1,
+      "utility": "Grouping",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "miss-esme": {
+      "name": "Miss Esme",
+      "field": "faction",
+      "values": [
+        "Spook Shack"
+      ],
+      "min": 1,
+      "utility": "Healing or Energy",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "officer-cui": {
+      "name": "Officer Cui",
+      "field": "faction",
+      "values": [
+        "Criminal Investigation Special Response Team"
+      ],
+      "min": 2,
+      "utility": "Physical damage",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "overtimeboo": {
+      "name": "Overtimeboo",
+      "field": "specialty",
+      "values": [
+        "Attack",
+        "Anomaly"
+      ],
+      "min": 1,
+      "utility": "Physical damage",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "paperboo": {
+      "name": "Paperboo",
+      "field": "specialty",
+      "values": [
+        "Defense"
+      ],
+      "min": 1,
+      "utility": "Taunt; conditional shield",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "penguinboo": {
+      "name": "Penguinboo",
+      "field": "attribute",
+      "values": [
+        "Ice"
+      ],
+      "min": 2,
+      "utility": "Ice Anomaly",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "plugboo": {
+      "name": "Plugboo",
+      "field": "attribute",
+      "values": [
+        "Electric"
+      ],
+      "min": 2,
+      "utility": "Electric Anomaly",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "red-moccus": {
+      "name": "Red Moccus",
+      "field": "faction",
+      "values": [
+        "Sons of Calydon"
+      ],
+      "min": 2,
+      "utility": "Grouping and damage",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "resonaboo": {
+      "name": "Resonaboo",
+      "field": "attribute",
+      "values": [
+        "Ether"
+      ],
+      "min": 2,
+      "utility": "Grouping and Ether Anomaly",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "robin": {
+      "name": "Robin",
+      "field": "faction",
+      "values": [
+        "Mockingbird"
+      ],
+      "min": 1,
+      "utility": "Damage, Daze or Anomaly depending on active Agent",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "rocketboo": {
+      "name": "Rocketboo",
+      "field": "attribute",
+      "values": [
+        "Fire"
+      ],
+      "min": 2,
+      "utility": "Fire Anomaly",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "safety": {
+      "name": "Safety",
+      "field": "faction",
+      "values": [
+        "Belobog Heavy Industries"
+      ],
+      "min": 2,
+      "utility": "Physical damage",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "sharkboo": {
+      "name": "Sharkboo",
+      "field": "attribute",
+      "values": [
+        "Ice"
+      ],
+      "min": 2,
+      "utility": "Ice Anomaly",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "snap": {
+      "name": "Snap",
+      "field": "faction",
+      "values": [
+        "Stars of Lyra"
+      ],
+      "min": 2,
+      "utility": "Damage buff even without faction condition; conditional healing",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    },
+    "sumoboo": {
+      "name": "Sumoboo",
+      "field": "specialty",
+      "values": [
+        "Stun"
+      ],
+      "min": 1,
+      "utility": "Daze",
+      "source": "https://mobalytics.gg/zzz/bangboos"
+    }
+  },
+  "discs": {
+    "astral-voice": {
+      "name": "Astral Voice",
+      "twoPiece": "ATK +10%",
+      "nonstackFour": true,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "branch-blade-song": {
+      "name": "Branch & Blade Song",
+      "twoPiece": "CRIT DMG +16%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "bunny-in-wonderland": {
+      "name": "Bunny in Wonderland",
+      "twoPiece": "HP +10%",
+      "nonstackFour": true,
+      "requiredSpecialty": "Defense",
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "chaos-jazz": {
+      "name": "Chaos Jazz",
+      "twoPiece": "Anomaly Proficiency +30",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "chaotic-metal": {
+      "name": "Chaotic Metal",
+      "twoPiece": "Ether DMG +10%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "dawn-s-bloom": {
+      "name": "Dawn's Bloom",
+      "twoPiece": "Basic Attack DMG +15%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "fanged-metal": {
+      "name": "Fanged Metal",
+      "twoPiece": "Physical DMG +10%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "feathered-fate": {
+      "name": "Feathered Fate",
+      "twoPiece": "Anomaly Proficiency +30",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "freedom-blues": {
+      "name": "Freedom Blues",
+      "twoPiece": "Anomaly Proficiency +30",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "hormone-punk": {
+      "name": "Hormone Punk",
+      "twoPiece": "ATK +10%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "inferno-metal": {
+      "name": "Inferno Metal",
+      "twoPiece": "Fire DMG +10%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "king-of-the-summit": {
+      "name": "King of the Summit",
+      "twoPiece": "Daze +6%",
+      "nonstackFour": true,
+      "requiredSpecialty": "Stun",
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "moonlight-lullaby": {
+      "name": "Moonlight Lullaby",
+      "twoPiece": "Energy Regen +20%",
+      "nonstackFour": true,
+      "requiredSpecialty": "Support",
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "notes-from-the-chained": {
+      "name": "Notes From the Chained",
+      "twoPiece": "Ice DMG +10%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "phaethon-s-melody": {
+      "name": "Phaethon's Melody",
+      "twoPiece": "Anomaly Mastery +8%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "polar-metal": {
+      "name": "Polar Metal",
+      "twoPiece": "Ice DMG +10%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "proto-punk": {
+      "name": "Proto Punk",
+      "twoPiece": "Shield Effect +15%",
+      "nonstackFour": true,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "puffer-electro": {
+      "name": "Puffer Electro",
+      "twoPiece": "PEN Ratio +8%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "shadow-harmony": {
+      "name": "Shadow Harmony",
+      "twoPiece": "Aftershock and Dash Attack DMG +15%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "shining-aria": {
+      "name": "Shining Aria",
+      "twoPiece": "Ether DMG +10%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "shockstar-disco": {
+      "name": "Shockstar Disco",
+      "twoPiece": "Impact +6%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "soul-rock": {
+      "name": "Soul Rock",
+      "twoPiece": "DEF +16%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "swing-jazz": {
+      "name": "Swing Jazz",
+      "twoPiece": "Energy Regen +20%",
+      "nonstackFour": true,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "thunder-metal": {
+      "name": "Thunder Metal",
+      "twoPiece": "Electric DMG +10%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "woodpecker-electro": {
+      "name": "Woodpecker Electro",
+      "twoPiece": "CRIT Rate +8%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    },
+    "yunkui-tales": {
+      "name": "Yunkui Tales",
+      "twoPiece": "HP +10%",
+      "nonstackFour": false,
+      "requiredSpecialty": null,
+      "source": "https://www.prydwen.gg/zenless/disk-drives"
+    }
+  },
+  "buildGuides": {
+    "miyabi": {
+      "engines": [
+        "hailstorm-shrine",
+        "weeping-gemini"
+      ],
+      "discs": [
+        "branch-blade-song"
+      ],
+      "source": "https://www.prydwen.gg/zenless/characters/miyabi"
+    },
+    "yixuan": {
+      "engines": [
+        "qingming-birdcage",
+        "puzzle-sphere"
+      ],
+      "discs": [
+        "yunkui-tales"
+      ],
+      "source": "https://www.prydwen.gg/zenless/characters/yixuan"
+    },
+    "manato": {
+      "engines": [
+        "qingming-birdcage",
+        "puzzle-sphere"
+      ],
+      "discs": [
+        "yunkui-tales"
+      ],
+      "source": "https://www.prydwen.gg/zenless/characters/manato"
+    },
+    "banyue": {
+      "engines": [
+        "qingming-birdcage",
+        "puzzle-sphere"
+      ],
+      "discs": [
+        "yunkui-tales"
+      ],
+      "source": "https://www.prydwen.gg/zenless/characters/banyue"
+    },
+    "nicole": {
+      "engines": [
+        "the-vault"
+      ],
+      "discs": [
+        "moonlight-lullaby",
+        "swing-jazz"
+      ],
+      "source": "https://www.prydwen.gg/zenless/characters/nicole-demara"
+    },
+    "lucy": {
+      "engines": [],
+      "discs": [
+        "moonlight-lullaby",
+        "astral-voice",
+        "swing-jazz"
+      ],
+      "source": "https://www.prydwen.gg/zenless/characters/lucy"
+    },
+    "trigger": {
+      "engines": [],
+      "discs": [
+        "astral-voice",
+        "swing-jazz",
+        "proto-punk"
+      ],
+      "source": "https://www.prydwen.gg/zenless/characters/trigger"
+    },
+    "lighter": {
+      "engines": [],
+      "discs": [
+        "astral-voice",
+        "swing-jazz",
+        "proto-punk"
+      ],
+      "source": "https://www.prydwen.gg/zenless/characters/lighter"
+    },
+    "burnice": {
+      "engines": [],
+      "discs": [
+        "chaos-jazz"
+      ],
+      "source": "https://www.prydwen.gg/zenless/characters/burnice"
+    },
+    "piper": {
+      "engines": [
+        "weeping-gemini",
+        "roaring-ride"
+      ],
+      "discs": [],
+      "source": "https://www.prydwen.gg/zenless/characters/piper"
+    }
+  }
+}

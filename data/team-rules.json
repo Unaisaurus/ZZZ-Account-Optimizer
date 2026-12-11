@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.5.0",
+  "version": "0.6.0",
   "patch": "3.4",
   "reviewed": "2026-12-11",
   "scope": "Partial Additional Ability rules and curated team candidates. A match means source-supported composition, not optimal damage, exact rotation, or guaranteed challenge performance. Same-attribute matching uses exact recorded attribute; special-attribute equivalence not assumed. Potential enhancements not modeled. No extrapolation to unreviewed teams.",
@@ -331,6 +331,31 @@
       "sameAttribute": false,
       "sameFaction": true,
       "source": "https://www.prydwen.gg/zenless/characters/severian"
+    },
+    "sunbringer": {
+      "specialties": [
+        "Stun",
+        "Defense",
+        "Armorer"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/sunbringer"
+    },
+    "corin": {
+      "specialties": [],
+      "sameAttribute": true,
+      "sameFaction": true,
+      "source": "https://www.prydwen.gg/zenless/characters/corin"
+    },
+    "ye-shunguang": {
+      "specialties": [
+        "Support",
+        "Defense"
+      ],
+      "sameAttribute": false,
+      "sameFaction": false,
+      "source": "https://www.prydwen.gg/zenless/characters/ye-shunguang"
     }
   },
   "templates": [
@@ -503,8 +528,8 @@
       "id": "team-12",
       "agents": [
         "yixuan",
-        "ju-fufu",
-        "pan-yinhu"
+        "pan-yinhu",
+        "ju-fufu"
       ],
       "reason": "Sheer Force support and stun/Decibel synergy; Pan should follow the carry in squad order.",
       "sources": [
@@ -743,8 +768,8 @@
       "id": "team-28",
       "agents": [
         "yidhari",
-        "dialyn",
-        "pan-yinhu"
+        "pan-yinhu",
+        "dialyn"
       ],
       "reason": "Rupture carry with stun support and Sheer Force buffs.",
       "sources": [
