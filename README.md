@@ -1,13 +1,30 @@
-# ZZZ Account Optimizer (ZAO)
+# ZZZ Account Optimizer (ZAO) — v0.1 foundation
 
-Unofficial local-first Zenless Zone Zero account planner. Initial development is in progress.
+Open `index.html` directly in a modern browser. No installation, account, network access, server, or credentials required. Alternatively serve the folder with `python -m http.server 8000` and visit `http://localhost:8000`. Browser storage is origin-specific; export a JSON backup before moving between file URLs, servers, or devices.
 
-## Project goals
+## What's implemented
+- Provisional name catalog derived from the previously inspected asset filenames (65 Agents, 100 W-Engines, 43 Bangboo, 32 disc sets and a starter material inventory).
+- Agent ownership, levels and promotion caps, base skill levels, Mindscapes, core skills, six disc slots (rank, level, set, main stat and free-text substats), W-Engine assignment, optional metadata and notes.
+- Physical W-Engine copies with individual levels, caps and refinements; one copy can be assigned to only one Agent at a time.
+- Bangboo and materials tracking; unknown values are distinct from zero.
+- Manual one-to-three squad planning with Agent reuse and optional Bangboo reuse checks; no automatic ranking yet.
+- Acquisition preferences: default excludes intentional limited S-rank Agent duplicates, prioritizes new Agents, and treats signature W-Engines as exceptional purchases. Owned Mindscapes remain recordable.
+- Local storage, JSON backup/restore, basic validation, and custom catalog entries.
 
-- Detailed Agent, W-Engine, Drive Disc, Bangboo and material inventory.
-- Explainable team recommendations and non-overlapping endgame squads.
-- Verified upgrade costs and account-specific investment planning.
-- No intentional limited S-rank Agent duplicate recommendations by default; limited signature W-Engines exceptional only. Owned duplicates remain valid.
-- Versioned game data and independent visual assets, with placeholders for missing artwork.
+## Data and assets
+The catalog is embedded as a versioned JSON block (`#catalog`) separate from the account save. It is an asset-derived name seed, not a verified game database. IDs are category-scoped name slugs; preserve them when renaming entries in future versions (migrate to explicit stable IDs before adding authoritative metadata). No art has been redistributed. Four missing material icons from versions 3.2 and 3.4 are reported; names and mechanics remain to be verified. For sprite sheets prefer extracting a static first frame when layout is verified; transparent boss portraits can be composited over a shared background. Never infer game mechanics from artwork alone.
 
-Personal account data stays local; do not commit personal saves. Game artwork redistribution requires permission review.
+## Next milestones
+1. Verify complete game catalog and authoritative data sources, upgrade cost tables, rank/attribute/specialty/faction, character kit interactions and challenge rules; record provenance and game patch for every dataset.
+2. Separate catalog into modular files with explicit stable IDs, version migrations and an asset manifest; add data/asset validation.
+3. Implement exact material-cost calculations, equipment compatibility, then team synergy scoring with explanations and confidence levels.
+4. Add constrained multi-squad search, enemy matchups and resource/acquisition optimization. Do not output fake DPS or unverified exact scores.
+5. Improve structured disc substats and inventory; evaluate supported account imports and artwork usage permissions before public deployment.
+
+## Limitations
+This is a dependency-free first slice rather than the proposed React/TypeScript/Vite stack; it is deliberately usable offline and can be migrated later. Local storage is not cloud sync. There is no automatic combat analysis, exact farming calculation, account API import, or verified full current game database yet. Skill levels are recorded before Mindscape bonuses. Do not commit exported account backups. Keep backup files private.
+
+Unofficial fan project; not affiliated with HoYoverse.
+
+## Tests
+`node test_logic.cjs` runs logic and view-template smoke tests with a stub DOM. `python test_smoke.py` is an optional browser interaction test (requires Playwright and Chromium). Browser automation in the development environment was blocked by managed browser policy, so the end-to-end browser test has not passed there. The optional test uses a routed test origin and no external network requests.
