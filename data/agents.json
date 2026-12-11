@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "reviewed": "2026-12-11",
-  "scope": "Partial reference-backed identity defaults, not a complete verified v3.4 roster. Pool is baseline, not current banner status; manual entries take precedence. No kit or synergy data.",
+  "scope": "All 65 original catalog identities populated using current public references. 64 released at review date, Kafka upcoming. Pool indicates baseline acquisition, not customized channel eligibility; identity defaults are editable. Special material families require in-game confirmation. No beta kit assumptions.",
   "records": {
     "anby": {
       "rank": "A",
@@ -18,8 +18,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "nicole": {
       "rank": "A",
@@ -35,8 +37,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "corin": {
       "rank": "A",
@@ -52,8 +56,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "billy": {
       "rank": "A",
@@ -69,8 +75,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "anton": {
       "rank": "A",
@@ -86,8 +94,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "ben": {
       "rank": "A",
@@ -103,8 +113,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "soukaku": {
       "rank": "A",
@@ -120,8 +132,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "lucy": {
       "rank": "A",
@@ -137,8 +151,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "seth": {
       "rank": "A",
@@ -154,8 +170,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "nekomata": {
       "rank": "S",
@@ -171,8 +189,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "soldier-11": {
       "rank": "S",
@@ -188,8 +208,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "miyabi": {
       "rank": "S",
@@ -205,8 +227,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "koleda": {
       "rank": "S",
@@ -222,8 +246,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "lycaon": {
       "rank": "S",
@@ -239,8 +265,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "lighter": {
       "rank": "S",
@@ -256,8 +284,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "grace": {
       "rank": "S",
@@ -273,8 +303,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "piper": {
       "rank": "A",
@@ -290,8 +322,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "ellen-joe": {
       "rank": "S",
@@ -307,8 +341,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "harumasa": {
       "rank": "S",
@@ -324,8 +360,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "rina": {
       "rank": "S",
@@ -341,8 +379,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "yanagi": {
       "rank": "S",
@@ -358,8 +398,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "zhu-yuan": {
       "rank": "S",
@@ -375,8 +417,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "qingyi": {
       "rank": "S",
@@ -392,8 +436,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "caesar": {
       "rank": "S",
@@ -409,8 +455,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "burnice": {
       "rank": "S",
@@ -426,8 +474,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "jane-doe": {
       "rank": "S",
@@ -443,8 +493,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "pulchra": {
       "rank": "A",
@@ -460,8 +512,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "astra-yao": {
       "rank": "S",
@@ -477,8 +531,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "evelyn": {
       "rank": "S",
@@ -494,8 +550,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "hugo": {
       "rank": "S",
@@ -511,8 +569,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "vivian": {
       "rank": "S",
@@ -528,8 +588,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "trigger": {
       "rank": "S",
@@ -545,8 +607,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "yixuan": {
       "rank": "S",
@@ -562,15 +626,17 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "soldier-0-anby": {
       "rank": "S",
       "pool": "Limited",
       "attribute": "Electric",
       "specialty": "Attack",
-      "faction": "Obol Squad",
+      "faction": "Defense Force - Silver Squad",
       "chipFamily": "Shock",
       "status": "reference-backed; review in game",
       "sources": [
@@ -579,8 +645,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "ju-fufu": {
       "rank": "S",
@@ -596,8 +664,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "yuzuha": {
       "rank": "S",
@@ -613,8 +683,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "pan-yinhu": {
       "rank": "A",
@@ -630,8 +702,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "alice": {
       "rank": "S",
@@ -647,8 +721,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "orphie": {
       "rank": "S",
@@ -664,8 +740,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "seed": {
       "rank": "S",
@@ -681,8 +759,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "zhao": {
       "rank": "S",
@@ -698,8 +778,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "sunna": {
       "rank": "S",
@@ -715,8 +797,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "dialyn": {
       "rank": "S",
@@ -732,8 +816,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "lucia": {
       "rank": "S",
@@ -749,8 +835,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "cissia": {
       "rank": "S",
@@ -766,8 +854,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "starlight-billy": {
       "rank": "S",
@@ -783,8 +873,10 @@
         "https://www.zzzlore.com/agents",
         "https://zzz.analytics.moe/wiki/agents/",
         "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://gachage.win/zzz/characters/"
+      ],
+      "releaseStatus": "released"
     },
     "sunbringer": {
       "rank": "S",
@@ -792,143 +884,390 @@
       "attribute": "Genesis Flare",
       "specialty": "Armorer",
       "faction": "Roscaelifer",
-      "chipFamily": null,
+      "chipFamily": "Burn",
       "status": "reference-backed; review in game",
       "sources": [
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://www.gamermir.com/zenless-zone-zero/articles/zenless-zone-zero-sunbringer-core-skills-materials",
+        "https://gachage.win/zzz/characters/",
         "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
-        "https://astravoy.net/zzz/agents",
-        "https://www.zzzlore.com/agents",
-        "https://zzz.analytics.moe/wiki/agents/",
-        "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released",
+      "releaseDate": "2026-12-02"
     },
     "robin": {
       "rank": "S",
-      "pool": "",
+      "pool": "Limited",
       "attribute": "Ether",
       "specialty": "Defense",
       "faction": "Unknown Realm",
       "chipFamily": "Ether",
-      "status": "announced in v3.4; availability/pool unverified",
+      "status": "released; crossover free claim and limited channel",
       "sources": [
-        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
-        "https://astravoy.net/zzz/agents",
-        "https://www.zzzlore.com/agents",
-        "https://zzz.analytics.moe/wiki/agents/",
-        "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://zenless.hoyoverse.com/en-us/news/167503",
+        "https://zenless.hoyoverse.com/en-us/news/167400"
+      ],
+      "releaseStatus": "released",
+      "releaseDate": "2026-12-02"
     },
     "kafka": {
       "rank": "S",
-      "pool": "",
+      "pool": "Limited",
       "attribute": "Electric",
       "specialty": "Anomaly",
       "faction": "Unknown Realm",
       "chipFamily": "Shock",
-      "status": "announced in v3.4; availability/pool unverified",
+      "status": "announced; scheduled channel not yet open at review date",
       "sources": [
+        "https://zenless.hoyoverse.com/en-us/news/167559",
+        "https://zenless.hoyoverse.com/en-us/news/167400"
+      ],
+      "releaseStatus": "upcoming",
+      "releaseDate": "2027-01-01"
+    },
+    "manato": {
+      "rank": "A",
+      "pool": "Permanent",
+      "attribute": "Fire",
+      "specialty": "Rupture",
+      "faction": "Spook Shack",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
         "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
-        "https://astravoy.net/zzz/agents",
-        "https://www.zzzlore.com/agents",
-        "https://zzz.analytics.moe/wiki/agents/",
-        "https://ultimatepicker.com/zzz/",
-        "https://zenless.hoyoverse.com/en-us/news/167559"
-      ]
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "aria": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ether",
+      "specialty": "Anomaly",
+      "faction": "Angels of Delusion",
+      "chipFamily": "Ether",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "banyue": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Fire",
+      "specialty": "Rupture",
+      "faction": "Krampus Compliance Authority",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "ye-shunguang": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Honed Edge",
+      "specialty": "Attack",
+      "faction": "Yunkui Summit",
+      "chipFamily": "Physical",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "yidhari": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ice",
+      "specialty": "Rupture",
+      "faction": "Spook Shack",
+      "chipFamily": "Freeze",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "nangong": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ether",
+      "specialty": "Stun",
+      "faction": "Angels of Delusion",
+      "chipFamily": "Ether",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "promeia": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ice",
+      "specialty": "Anomaly",
+      "faction": "Krampus Compliance Authority",
+      "chipFamily": "Freeze",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "velina": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Wind",
+      "specialty": "Anomaly",
+      "faction": "External Strategy Department",
+      "chipFamily": "Windbite",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "norma": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Fire",
+      "specialty": "Stun",
+      "faction": "External Strategy Department",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "remielle": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Lumiflux",
+      "specialty": "Anomaly",
+      "faction": "Covenant of Dayat",
+      "chipFamily": "Lumiflux",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "sigrid": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Ice",
+      "specialty": "Attack",
+      "faction": "Airspace Patrol Department",
+      "chipFamily": "Freeze",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "pyrois": {
+      "rank": "I",
+      "pool": "Other",
+      "attribute": "Ether",
+      "specialty": "Attack",
+      "faction": "Phaethon",
+      "chipFamily": "Ether",
+      "status": "story I-Rank; special acquisition and enhancement systems; standard costs not verified",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents",
+        "https://zenless-zone-zero.fandom.com/wiki/Pyrois",
+        "https://timesaver.gg/blog/zzz-characters-list"
+      ],
+      "releaseStatus": "released",
+      "standardCostExcluded": true
+    },
+    "claret": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Electric",
+      "specialty": "Armorer",
+      "faction": "Flint Workshop",
+      "chipFamily": "Shock",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "phoenix": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Fire",
+      "specialty": "Anomaly",
+      "faction": "Krampus Compliance Authority",
+      "chipFamily": "Burn",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "roxy": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Wind",
+      "specialty": "Stun",
+      "faction": "Flint Workshop",
+      "chipFamily": "Windbite",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents"
+      ],
+      "releaseStatus": "released"
+    },
+    "severian": {
+      "rank": "S",
+      "pool": "Limited",
+      "attribute": "Wind",
+      "specialty": "Attack",
+      "faction": "Metropolitan Order Division",
+      "chipFamily": "Windbite",
+      "status": "reference-backed; review in game",
+      "sources": [
+        "https://gachage.win/zzz/characters/",
+        "https://senseos.gg/guides/zenless-zone-zero/zenless-zone-zero-agents-by-specialty/",
+        "https://metammo.com/zenless-zone-zero-guide/agents",
+        "https://zzz.gachabase.net/agents/1631/severian/release?lang=en"
+      ],
+      "releaseStatus": "released"
     }
   },
-  "unreviewed": [
-    {
-      "id": "manato",
-      "name": "Manato"
-    },
-    {
-      "id": "aria",
-      "name": "Aria"
-    },
-    {
-      "id": "banyue",
-      "name": "Banyue"
-    },
-    {
-      "id": "ye-shunguang",
-      "name": "Ye Shunguang"
-    },
-    {
-      "id": "yidhari",
-      "name": "Yidhari"
-    },
-    {
-      "id": "nangong",
-      "name": "Nangong"
-    },
-    {
-      "id": "promeia",
-      "name": "Promeia"
-    },
-    {
-      "id": "velina",
-      "name": "Velina"
-    },
-    {
-      "id": "norma",
-      "name": "Norma"
-    },
-    {
-      "id": "remielle",
-      "name": "Remielle"
-    },
-    {
-      "id": "sigrid",
-      "name": "Sigrid"
-    },
-    {
-      "id": "pyrois",
-      "name": "Pyrois"
-    },
-    {
-      "id": "claret",
-      "name": "Claret"
-    },
-    {
-      "id": "phoenix",
-      "name": "Phoenix"
-    },
-    {
-      "id": "roxy",
-      "name": "Roxy"
-    },
-    {
-      "id": "severian",
-      "name": "Severian"
-    }
-  ],
+  "unreviewed": [],
   "coreMaterials": {
     "zhao": {
       "expert": "Higher Dimensional Data: Spiked Corruption Core",
       "weekly": "Clouded Crystalline Substance",
-      "source": "https://www.zzz-build.com/agents/zhao/materials"
+      "source": "https://www.zzz-build.com/agents/zhao/materials",
+      "status": "prior mapping; needs exact name confirmation"
     },
     "sunna": {
-      "expert": "Higher Dimensional Data: Bloodstained Miasma Feathers",
+      "expert": "Higher Dimensional Data: Bloodstained Miasma Feather",
       "weekly": "Clouded Crystalline Substance",
-      "source": "https://allthings.how/all-sunna-materials-for-promotion-skills-core-skills-and-w-engine-in-zenless-zone-zero/"
+      "source": "https://allthings.how/all-sunna-materials-for-promotion-skills-core-skills-and-w-engine-in-zenless-zone-zero/",
+      "status": "source varies singular/plural; confirm exact inventory name"
     },
     "promeia": {
       "expert": "Higher Dimensional Data: Toxic Edge",
       "weekly": "Marrow-Draining Thorn",
-      "source": "https://www.zzz-build.com/agents/promeia/materials"
+      "source": "https://www.zzz-build.com/agents/promeia/materials",
+      "status": "prior mapping; needs exact name confirmation"
     },
     "remielle": {
       "expert": "Higher Dimensional Data: Deep Erosion Circuit",
       "weekly": "Timeworn Husk",
-      "source": "https://www.zzz-build.com/agents/remielle/materials"
+      "source": "https://www.zzz-build.com/agents/remielle/materials",
+      "status": "prior mapping; needs exact name confirmation"
     },
     "seed": {
       "expert": "Higher Dimensional Data: Mortal Cleave",
       "weekly": "Exuvia of Refinement",
-      "source": "https://www.zzz-build.com/agents/seed/materials"
+      "source": "https://www.zzz-build.com/agents/seed/materials",
+      "status": "prior mapping; needs exact name confirmation"
+    },
+    "sunbringer": {
+      "expert": "Higher Dimensional Data: Tattered Dreamveil",
+      "weekly": "Doomsday Blade",
+      "source": "https://www.gamermir.com/zenless-zone-zero/articles/zenless-zone-zero-sunbringer-core-skills-materials",
+      "status": "reference-backed"
+    },
+    "robin": {
+      "expert": "Higher Dimensional Data: Tattered Dreamveil",
+      "weekly": "Doomsday Blade",
+      "source": "https://www.zzz-build.com/agents/robin/materials",
+      "status": "reference-backed"
+    },
+    "kafka": {
+      "expert": "Higher Dimensional Data: Toxic Edge",
+      "weekly": "Marrow-Draining Thorn",
+      "source": "https://www.zzz-build.com/agents/kafka/materials",
+      "status": "pre-release; recheck after release"
+    },
+    "claret": {
+      "expert": "Higher Dimensional Data: Imitation Core",
+      "weekly": "Counterfeit Nucleus",
+      "source": "https://www.zzz-build.com/agents/claret/materials",
+      "status": "reference-backed"
+    },
+    "roxy": {
+      "expert": "Higher Dimensional Data: Imitation Core",
+      "weekly": "Counterfeit Nucleus",
+      "source": "https://zzz.gachabase.net/items/materials/110011/counterfeit-nucleus/release?lang=eng",
+      "status": "weekly confirmed; expert needs individual confirmation"
+    },
+    "miyabi": {
+      "expert": "Higher Dimensional Data: Thunderous Dragon",
+      "weekly": "Sycophant's Refinement",
+      "source": "https://www.zzz-build.com/agents/miyabi/materials",
+      "status": "reference-backed"
+    },
+    "nicole": {
+      "expert": "Higher Dimensional Data: Murderous Obituary",
+      "weekly": "Ferocious Grip",
+      "source": "https://pity.gg/zenless-zone-zero/characters/nicole-demara",
+      "status": "reference-backed"
+    },
+    "astra-yao": {
+      "expert": "Higher Dimensional Data: Thunderous Dragon",
+      "weekly": "Finale Dance Shoes",
+      "source": "https://www.pockettactics.com/zenless-zone-zero/astra-yao",
+      "status": "reference-backed"
     }
-  }
+  },
+  "patch": "3.4",
+  "upcomingOutsideCatalog": [
+    {
+      "name": "Cecilia Lorei",
+      "attribute": "Wind",
+      "specialty": "Support",
+      "status": "announced; not part of released 3.4 roster",
+      "source": "https://gachage.win/zzz/news/2026-11-28-cecilia-hugie-agent-records/"
+    },
+    {
+      "name": "Hugie Hermond",
+      "attribute": "Ice",
+      "specialty": "Rupture",
+      "status": "announced; not part of released 3.4 roster",
+      "source": "https://gachage.win/zzz/news/2026-11-28-cecilia-hugie-agent-records/"
+    }
+  ]
 }

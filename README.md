@@ -1,4 +1,4 @@
-# ZZZ Account Optimizer (ZAO) — v0.3 foundation
+# ZZZ Account Optimizer (ZAO) — v0.4 foundation
 
 Open `index.html` directly in a modern browser. No installation, account, network access, server, or credentials required. Alternatively serve the folder with `python -m http.server 8000` and visit `http://localhost:8000`. Browser storage is origin-specific; export a JSON backup before moving between file URLs, servers, or devices.
 
@@ -34,3 +34,6 @@ Select an owned Agent, confirm the chip family, and set each base skill target o
 
 ## v0.3: Agent identities and promotions
 Partial reference-backed Agent defaults are keyed by existing catalog IDs; saved user values take precedence. Unreviewed entries remain available for manual entry, not treated as verified. See `data/agents.json` for sources and coverage, including five example Core Skill material mappings (not a Core Skill cost calculator). Promotions calculate incremental standard cap unlocks for all seven specialties and show raw inventory shortfalls. EXP and training costs, substitutions, crafting, full kit data, active banner availability and current-patch exceptions remain unverified. Run `node scripts/sync-data.cjs`, `node tests/logic.cjs`, and `node tests/promotions.cjs` after data edits. Save schema unchanged.
+
+## v0.4: Version 3.4 roster and Agent growth
+All 65 seed identities populated, with Kafka marked upcoming (2027-01-01), Robin released and free claim noted, and Pyrois I-Rank / nonstandard costs excluded. No automatic ownership or save migration. Two separately announced future Agents tracked outside the catalog. Review date 2026-12-11; pool does not describe customized channels. Sources may still disagree; all fields editable. Growth page calculates standard Core node costs (confirmed mappings or manual material selections), EXP and equivalent logs. Unknown within-level EXP assumes zero; no training Denny, mixed log optimization, or special growth costs. Four officially named v3.2/v3.4 missing art items recorded. Run `node tests/growth.cjs` plus existing tests after syncing. Full browser testing pending.

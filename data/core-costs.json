@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "reviewed": "2026-12-11",
+  "scope": "Standard A/S Agent Core Skill nodes; no Pyrois or special enhancement mechanics. User confirmation required for material names not reviewed.",
+  "sources": [
+    "https://www.icy-veins.com/zenless-zone-zero/agent-leveling",
+    "https://www.gamermir.com/zenless-zone-zero/articles/zenless-zone-zero-sunbringer-core-skill-materials",
+    "https://pity.gg/zenless-zone-zero/characters/nicole-demara"
+  ],
+  "steps": [
+    {
+      "node": "A",
+      "expert": 0,
+      "weekly": 0,
+      "denny": 5000
+    },
+    {
+      "node": "B",
+      "expert": 2,
+      "weekly": 0,
+      "denny": 12000
+    },
+    {
+      "node": "C",
+      "expert": 4,
+      "weekly": 0,
+      "denny": 28000
+    },
+    {
+      "node": "D",
+      "expert": 9,
+      "weekly": 2,
+      "denny": 60000
+    },
+    {
+      "node": "E",
+      "expert": 15,
+      "weekly": 3,
+      "denny": 100000
+    },
+    {
+      "node": "F",
+      "expert": 30,
+      "weekly": 4,
+      "denny": 200000
+    }
+  ],
+  "missingArtwork": [
+    {
+      "name": "Higher Dimensional Data: Imitation Core",
+      "version": "3.2"
+    },
+    {
+      "name": "Counterfeit Nucleus",
+      "version": "3.2"
+    },
+    {
+      "name": "Higher Dimensional Data: Tattered Dreamveil",
+      "version": "3.4"
+    },
+    {
+      "name": "Doomsday Blade",
+      "version": "3.4"
+    }
+  ]
+}
