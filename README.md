@@ -1,4 +1,4 @@
-# ZZZ Account Optimizer (ZAO) — v0.8 foundation
+# ZZZ Account Optimizer (ZAO) — v0.9 foundation
 
 Open `index.html` directly in a modern browser. No installation, account, network access, server, or credentials required. Alternatively serve the folder with `python -m http.server 8000` and visit `http://localhost:8000`. Browser storage is origin-specific; export a JSON backup before moving between file URLs, servers, or devices.
 
@@ -49,3 +49,6 @@ Versioned December 2–18 Deadly Assault Trial snapshot, separate Adversity pres
 
 ## v0.8: Shared investment portfolio and performance history
 Persist optional per-Agent upgrade targets, shared inventory shortfalls, an EXP-equivalent pool and editable farming assumptions. Battery costs are sourced; yields are user-entered. The separate-material scenario excludes co-drops, synthesis, training Denny, passive income and RNG; unknown costs and inventories are identified. Three free weekly claims shared globally. History stores manually recorded results with build/equipment snapshots; does not infer causation or automatically rank combat performance. Old schema-1 backups are accepted; optional fields validated on load/import. Run `node tests/portfolio.cjs` and existing tests. Full browser interaction testing pending.
+
+## v0.9: Local artwork and grouped navigation
+Download your own Drive collection and extract it, then use Artwork > Select artwork folder in a browser supporting directory inputs. Images stay in session memory and object URLs are created on demand, revoked on unload; reselect after reload. No artwork bytes, fonts, Drive credentials or private IDs bundled. Account backups remain independent. Filename aliases match Agent full names and Mindscape variants. Transparent enemy sprite plus independent card/infobox category background; endgame defaults to Boss styling pending category review. Drive Disc artwork uses set ID, rank/slot/level separately. Sheet frame grid is explicit: default 1x1 displays whole file until confirmed. Duplicate keys reported rather than silently picked. Newborn Chain name mapped to user-supplied filename; encounter mechanics unchanged. UI has grouped navigation and Agent/equipment/material visuals. Run `node tests/artwork.cjs`; actual browser image decoding, folder picker and layout remain unverified. No artwork redistribution rights assumed.

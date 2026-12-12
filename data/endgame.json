@@ -38,7 +38,7 @@
       "stages": [
         {
           "id": "newborn",
-          "name": "Newborn Chain - ???",
+          "name": "Newborn Chain - Nameless Kelim",
           "weak": [
             "Fire"
           ],
@@ -193,7 +193,7 @@
       "stages": [
         {
           "id": "phase2-0",
-          "name": "Newborn Chain - ???",
+          "name": "Newborn Chain - Nameless Kelim",
           "weak": [],
           "resist": [],
           "favor": [],

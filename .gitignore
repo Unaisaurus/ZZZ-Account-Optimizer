@@ -4,3 +4,8 @@ __pycache__/
 *.backup.json
 account*.json
 .zao-local/
+
+# Private local artwork; never commit game asset pack or fonts.
+/ZZZ Useful pngs/
+/artwork-local/
+/assets-local/
