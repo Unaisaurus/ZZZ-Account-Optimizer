@@ -1,0 +1,1 @@
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');const dir=path.join(__dirname,'../tests');for(const file of fs.readdirSync(dir).filter(x=>x.endsWith('.cjs')).sort()){console.log('\n'+file);cp.execFileSync(process.execPath,[path.join(dir,file)],{stdio:'inherit'});}console.log('\nAll Node suites passed. Browser tests are separate.');

@@ -1,4 +1,4 @@
-# ZZZ Account Optimizer (ZAO) — v0.9 foundation
+# ZZZ Account Optimizer (ZAO) — v0.10 alpha
 
 Open `index.html` directly in a modern browser. No installation, account, network access, server, or credentials required. Alternatively serve the folder with `python -m http.server 8000` and visit `http://localhost:8000`. Browser storage is origin-specific; export a JSON backup before moving between file URLs, servers, or devices.
 
@@ -52,3 +52,6 @@ Persist optional per-Agent upgrade targets, shared inventory shortfalls, an EXP-
 
 ## v0.9: Local artwork and grouped navigation
 Download your own Drive collection and extract it, then use Artwork > Select artwork folder in a browser supporting directory inputs. Images stay in session memory and object URLs are created on demand, revoked on unload; reselect after reload. No artwork bytes, fonts, Drive credentials or private IDs bundled. Account backups remain independent. Filename aliases match Agent full names and Mindscape variants. Transparent enemy sprite plus independent card/infobox category background; endgame defaults to Boss styling pending category review. Drive Disc artwork uses set ID, rank/slot/level separately. Sheet frame grid is explicit: default 1x1 displays whole file until confirmed. Duplicate keys reported rather than silently picked. Newborn Chain name mapped to user-supplied filename; encounter mechanics unchanged. UI has grouped navigation and Agent/equipment/material visuals. Run `node tests/artwork.cjs`; actual browser image decoding, folder picker and layout remain unverified. No artwork redistribution rights assumed.
+
+## v0.10 alpha: first account-entry release
+Quick roster setup changes ownership only, preserving existing builds. Agent form drafts survive in-session rerenders and navigation; Save Agent persists to localStorage, and closing with unsaved drafts triggers a browser warning. Artwork can optionally be copied into an IndexedDB pack and manually restored; quota and private browsing can prevent storage. The standalone app includes no game artwork, remote analytics, credentials or account data. See `docs/alpha-checklist.md` for first-run instructions and browser test checklist. Run `node scripts/test-all.cjs` for all Node tests. Browser verification remains pending; calculations and recommendations remain partial research previews.
